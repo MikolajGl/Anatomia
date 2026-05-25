@@ -1,0 +1,164 @@
+{
+  "questions": [
+    {
+      "type": "abcd",
+      "question": "Ile kręgów ma odcinek szyjny kręgosłupa?",
+      "answers": {
+        "A": "5",
+        "B": "7",
+        "C": "12",
+        "D": "4"
+      },
+      "correct": "B"
+    },
+    {
+      "type": "abcd",
+      "question": "Ile kręgów ma odcinek piersiowy kręgosłupa?",
+      "answers": {
+        "A": "12",
+        "B": "7",
+        "C": "5",
+        "D": "3"
+      },
+      "correct": "A"
+    },
+    {
+      "type": "abcd",
+      "question": "Ile kręgów ma odcinek lędźwiowy kręgosłupa?",
+      "answers": {
+        "A": "7",
+        "B": "5",
+        "C": "12",
+        "D": "4"
+      },
+      "correct": "B"
+    },
+    {
+      "type": "model",
+      "question": "Wskaż atlas (C1).",
+      "correct_bone": "c1_beige_0"
+    },
+    {
+      "type": "model",
+      "question": "Wskaż obrotnik (C2).",
+      "correct_bone": "c2_beige_0"
+    },
+    {
+      "type": "abcd",
+      "question": "Za co odpowiada atlas (C1)?",
+      "answers": {
+        "A": "Obrót głowy",
+        "B": "Zginanie i prostowanie głowy",
+        "C": "Stabilizacja barków",
+        "D": "Łączenie kręgosłupa z miednicą"
+      },
+      "correct": "B"
+    },
+    {
+      "type": "abcd",
+      "question": "Za co odpowiada obrotnik (C2)?",
+      "answers": {
+        "A": "Zginanie głowy do przodu",
+        "B": "Obrót głowy wokół osi pionowej",
+        "C": "Utrzymanie postawy ciała",
+        "D": "Łączenie kości miednicy"
+      },
+      "correct": "B"
+    },
+    {
+      "type": "abcd",
+      "question": "Który odcinek kręgosłupa ma kształt S-kształtny (essowaty)?",
+      "answers": {
+        "A": "Szyjny",
+        "B": "Piersiowy",
+        "C": "Lędźwiowy",
+        "D": "Krzyżowy"
+      },
+      "correct": "C"
+    },
+    {
+      "type": "tf",
+      "question": "Kręgi piersiowe mają dołeczki żebrowe.",
+      "answers": {
+        "A": "Prawda",
+        "B": "Fałsz"
+      },
+      "correct": "Prawda"
+    },
+    {
+      "type": "tf",
+      "question": "Kanał kręgowy zawiera rdzeń kręgowy od odcinka szyjnego do lędźwiowego.",
+      "answers": {
+        "A": "Prawda",
+        "B": "Fałsz"
+      },
+      "correct": "Prawda"
+    },
+    {
+      "type": "abcd",
+      "question": "Jaką funkcję pełnią otwory w wyrostkach poprzecznych najwyższych kręgów szyjnych?",
+      "answers": {
+        "A": "Przechodzą przez nie nerwy",
+        "B": "Przechodzą przez nie tętnice doprowadzające krew do mózgu",
+        "C": "Służą do mocowania mięśni szyi",
+        "D": "Nie mają znaczenia funkcjonalnego"
+      },
+      "correct": "B"
+    },
+    {
+      "type": "abcd",
+      "question": "Za co odpowiadają połączenia stawowe między kręgami?",
+      "answers": {
+        "A": "Umożliwiają ruchomość kręgosłupa i stabilizują jego strukturę",
+        "B": "Chronią rdzeń kręgowy przed urazami",
+        "C": "Tworzą krzywizny kręgosłupa",
+        "D": "Łączą kręgi z miednicą"
+      },
+      "correct": "A"
+    },
+    {
+      "type": "abcd",
+      "question": "Ułóż odcinki kręgosłupa w prawidłowej kolejności od najwyższego do najniższego.",
+      "answers": {
+        "A": "Piersiowy → Szyjny → Lędźwiowy → Krzyżowy → Ogonowy",
+        "B": "Szyjny → Piersiowy → Lędźwiowy → Krzyżowy → Ogonowy",
+        "C": "Lędźwiowy → Szyjny → Piersiowy → Krzyżowy → Ogonowy",
+        "D": "Szyjny → Lędźwiowy → Piersiowy → Krzyżowy → Ogonowy"
+      },
+      "correct": "B"
+    },
+    {
+      "type": "abcd",
+      "question": "Czym jest skolioza?",
+      "answers": {
+        "A": "Wygięciem kręgosłupa do przodu",
+        "B": "Wygięciem kręgosłupa do tyłu",
+        "C": "Bocznym skrzywieniem kręgosłupa",
+        "D": "Brakiem skrzywień kręgosłupa"
+      },
+      "correct": "C"
+    },
+    {
+      "type": "abcd",
+      "question": "Czym jest lordoza?",
+      "answers": {
+        "A": "Bocznym skrzywieniem kręgosłupa",
+        "B": "Wygięciem kręgosłupa do przodu",
+        "C": "Wygięciem kręgosłupa do tyłu",
+        "D": "Brakiem skrzywień kręgosłupa"
+      },
+      "correct": "B"
+    },
+    {
+  "type": "abcd",
+  "question": "Dlaczego u ludzi występuje essowate (S-kształtne) wygięcie kręgosłupa?",
+  "answers": {
+    "A": "Aby umożliwić ruchy obrotowe głowy",
+    "B": "Aby lepiej amortyzować wstrząsy i utrzymać równowagę przy wyprostowanej postawie",
+    "C": "Aby zwiększyć długość kręgosłupa",
+    "D": "Aby chronić rdzeń kręgowy przed urazami"
+  },
+  "correct": "B"
+}
+  ]
+}

@@ -1,0 +1,994 @@
+{
+  "boneDescriptions": {
+    "Cranium_beige_0": {
+      "description": "Czaszka – szkielet głowy, chroni mózg i narządy zmysłów, stanowi miejsce przyczepu mięśni. Składa się z mózgoczaszki i trzewioczaszki.",
+      "details": "Mózgoczaszka obejmuje: kość czołową, ciemieniowe, potyliczną, skroniowe, klinową i sitową. Trzewioczaszka obejmuje: kości nosowe, jarzmowe, podniebienne, łzowe, małżowinę nosową dolną, lemiesz, szczękę i żuchwę.",
+      "wiki": "https://pl.wikipedia.org/wiki/Czaszka",
+      "matura": true
+    },
+    "Mandible_beige_0": {
+      "description": "Żuchwa (łac. mandibula) – jedyna ruchoma kość czaszki, umożliwia gryzienie i żucie.",
+      "details": "Składa się z trzonu i dwóch gałęzi. Trzon żuchwy bierze udział w tworzeniu dolnej części twarzy i zawiera zęby dolne. Gałęzie żuchwy łączą się z kością skroniową tworząc staw skroniowo żuchwowy, który pozwala na ruchy umożliwające przeżuwanie pokarmu oraz mówienie." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Żuchwa",
+      "matura": true
+    },
+    "hyoid_beige_0": {
+      "description": "Kość gnykowa – leży w szyi, stanowi punkt przyczepu dla mięśni języka i gardła.",
+      "details": "Nieparzysta kość trzwioczaszki, która nie łączy się stawowo z innymi kościami. pełni funkcję w ruchach krtani i języka oraz stanowi punkt przyczepu dla mięśni języka i mięśni gardła." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_gnykowa",
+      "matura": true
+    },
+    "c1_beige_0": {
+      "description": "Kręg szyjny C1 (atlas) – podtrzymuje czaszkę, umożliwia ruch potakiwania.",
+      "details": "Pierwszy kręg szyjny podtrzymuje czaszkę.Nie ma trzonu, zamiast tego posiada łuki kręgowe oraz masy boczne, które tworzą duże powierzchnie stawowe łączące się z kością potyliczną czaszki co pozwala na ruchy potakiwania głową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Atlas_(kręg)",
+      "matura": true
+    },
+    "c2_beige_0": {
+      "description": "Kręg szyjny C2 (oś, axis) (obrotnik) – umożliwia obracanie głowy.",
+      "details": "Drugi kręg szyjny, C2, posiada charakterystyczny wyrostek zębowy (dens), który łączy się z przednią powierzchnią łuku przedniego atlasu. Połączenie to tworzy staw obrotowy, umożliwiający ruchy skrętne głowy." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Obrotnik",
+      "matura": true
+    },
+    "c3_beige_0": {
+      "description": "Kręg szyjny C3 – jeden z siedmiu kręgów szyjnych, wspiera szyję i umożliwia ruchy głowy.",
+      "details": "Jeden z siedmiu kręgów odcinka szyjnego kręgosłupa.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_szyjne",
+      "matura": true
+    },
+    "c4_beige_0": {
+      "description": "Kręg szyjny C4 – uczestniczy w podtrzymywaniu szyi i ruchach głowy.",
+      "details": "Jeden z siedmiu kręgów odcinka szyjnego kręgosłupa.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_szyjne",
+      "matura": true
+    },
+    "c5_beige_0": {
+      "description": "Kręg szyjny C5 – część odcinka szyjnego kręgosłupa, zapewnia ruchomość szyi.",
+      "details": "Jeden z siedmiu kręgów odcinka szyjnego kręgosłupa.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_szyjne",
+      "matura": true
+    },
+    "c6_beige_0": {
+      "description": "Kręg szyjny C6 – ważny dla podtrzymywania szyi i ochrony rdzenia kręgowego.",
+      "details": "Jeden z siedmiu kręgów odcinka szyjnego kręgosłupa.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_szyjne",
+      "matura": true
+    },
+    "c7_beige_0": {
+      "description": "Kręg szyjny C7 – najbardziej wystający kręg szyjny, stanowi punkt orientacyjny.",
+      "details": "Zwany wystającym, jest charakteryzowany przez posiadanie długiego wyrostka kolczystego, który można wyczuć na karku najłątiwej przy schyleniu głowy. Jeden z siedmiu kręgów odcinka szyjnego kręgosłupa.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_szyjne",
+      "matura": true
+    },
+    "t1_beige_0": {
+      "description": "Kręg piersiowy Th1 – pierwszy kręg piersiowy, łączy się z żebrami.",
+      "details": "Jeden z dwunastu kręgów piersiowych, które tworzą piersiowy odcinek kręgosłupa.Z boków  posiadają dołki żebrowe dla 12 par żeber, które wraz z mostkiem tworzą klatkę piersiową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_piersiowe",
+      "matura": true
+    },
+    "t2_beige_0": {
+      "description": "Kręg piersiowy Th2 – wspiera klatkę piersiową i łączy się z żebrami.",
+      "details": "Jeden z dwunastu kręgów piersiowych, które tworzą piersiowy odcinek kręgosłupa.Z boków  posiadają dołki żebrowe dla 12 par żeber, które wraz z mostkiem tworzą klatkę piersiową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_piersiowe",
+      "matura": true
+    },
+    "t3_beige_0": {
+      "description": "Kręg piersiowy Th3 – część środkowego odcinka kręgosłupa, przyczep dla żeber.",
+      "details": "Jeden z dwunastu kręgów piersiowych, które tworzą piersiowy odcinek kręgosłupa.Z boków  posiadają dołki żebrowe dla 12 par żeber, które wraz z mostkiem tworzą klatkę piersiową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_piersiowe",
+      "matura": true
+    },
+    "t4_beige_0": {
+      "description": "Kręg piersiowy Th4 – wspiera klatkę piersiową i ochrania rdzeń kręgowy.",
+      "details": "Jeden z dwunastu kręgów piersiowych, które tworzą piersiowy odcinek kręgosłupa.Z boków  posiadają dołki żebrowe dla 12 par żeber, które wraz z mostkiem tworzą klatkę piersiową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_piersiowe",
+      "matura": true
+    },
+    "t5_beige_0": {
+      "description": "Kręg piersiowy Th5 – kręg środkowej części piersiowej, stabilizuje tułów.",
+      "details": "Jeden z dwunastu kręgów piersiowych, które tworzą piersiowy odcinek kręgosłupa.Z boków  posiadają dołki żebrowe dla 12 par żeber, które wraz z mostkiem tworzą klatkę piersiową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_piersiowe",
+      "matura": true
+    },
+    "t6_beige_0": {
+      "description": "Kręg piersiowy Th6 – element kręgosłupa piersiowego, przyczep żeber.",
+      "details": "Jeden z dwunastu kręgów piersiowych, które tworzą piersiowy odcinek kręgosłupa.Z boków  posiadają dołki żebrowe dla 12 par żeber, które wraz z mostkiem tworzą klatkę piersiową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_piersiowe",
+      "matura": true
+    },
+    "t7_beige_0": {
+      "description": "Kręg piersiowy Th7 – wspiera budowę klatki piersiowej.",
+      "details": "Jeden z dwunastu kręgów piersiowych, które tworzą piersiowy odcinek kręgosłupa.Z boków  posiadają dołki żebrowe dla 12 par żeber, które wraz z mostkiem tworzą klatkę piersiową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_piersiowe",
+      "matura": true
+    },
+    "t8_beige_0": {
+      "description": "Kręg piersiowy Th8 – stabilizuje tułów, łączy się z żebrami.",
+      "details": "Jeden z dwunastu kręgów piersiowych, które tworzą piersiowy odcinek kręgosłupa.Z boków  posiadają dołki żebrowe dla 12 par żeber, które wraz z mostkiem tworzą klatkę piersiową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_piersiowe",
+      "matura": true
+    },
+    "t9_beige_0": {
+      "description": "Kręg piersiowy Th9 – kręg w dolnej części odcinka piersiowego.",
+      "details": "Jeden z dwunastu kręgów piersiowych, które tworzą piersiowy odcinek kręgosłupa.Z boków  posiadają dołki żebrowe dla 12 par żeber, które wraz z mostkiem tworzą klatkę piersiową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_piersiowe",
+      "matura": true
+    },
+    "t10_beige_0": {
+      "description": "Kręg piersiowy Th10 – łączy się z żebrami i stabilizuje klatkę piersiową.",
+      "details": "Jeden z dwunastu kręgów piersiowych, które tworzą piersiowy odcinek kręgosłupa.Z boków  posiadają dołki żebrowe dla 12 par żeber, które wraz z mostkiem tworzą klatkę piersiową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_piersiowe",
+      "matura": true
+    },
+    "t11_beige_0": {
+      "description": "Kręg piersiowy Th11 – dolny kręg piersiowy, łączy się z żebrami rzekomymi.",
+      "details": "Jeden z dwunastu kręgów piersiowych, które tworzą piersiowy odcinek kręgosłupa.Z boków  posiadają dołki żebrowe dla 12 par żeber, które wraz z mostkiem tworzą klatkę piersiową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_piersiowe",
+      "matura": true
+    },
+    "t12_beige_0": {
+      "description": "Kręg piersiowy Th12 – przejściowy kręg między odcinkiem piersiowym a lędźwiowym.",
+      "details": "Jeden z dwunastu kręgów piersiowych, które tworzą piersiowy odcinek kręgosłupa.Z boków  posiadają dołki żebrowe dla 12 par żeber, które wraz z mostkiem tworzą klatkę piersiową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_piersiowe",
+      "matura": true
+    },
+    "l1_beige_0": {
+      "description": "Kręg lędźwiowy L1 – pierwszy z pięciu kręgów lędźwiowych, wspiera tułów.",
+      "details": "Jeden z pięciu kręgów odcinka lędźwiowego kręgosłupa, które są największymi i najbardziej masywnymi kręgami, ponieważ są odpowiedzialne za przenoszenie ciężaru górnej części ciała na miednicę. Posiadają wyrostki poprzeczne i kolczyste, które są krótsze i grubsze niż w kręgach piersiowych i szyjnych." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_lędźwiowe",
+      "matura": true
+    },
+    "l2_beige_0": {
+      "description": "Kręg lędźwiowy L2 – stabilizuje dolny odcinek pleców.",
+      "details": "Jeden z pięciu kręgów odcinka lędźwiowego kręgosłupa, które są największymi i najbardziej masywnymi kręgami, ponieważ są odpowiedzialne za przenoszenie ciężaru górnej części ciała na miednicę. Posiadają wyrostki poprzeczne i kolczyste, które są krótsze i grubsze niż w kręgach piersiowych i szyjnych." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_lędźwiowe",
+      "matura": true
+    },
+    "l3_beige_0": {
+      "description": "Kręg lędźwiowy L3 – środkowy kręg lędźwiowy, narażony na duże obciążenia.",
+      "details": "Jeden z pięciu kręgów odcinka lędźwiowego kręgosłupa, które są największymi i najbardziej masywnymi kręgami, ponieważ są odpowiedzialne za przenoszenie ciężaru górnej części ciała na miednicę. Posiadają wyrostki poprzeczne i kolczyste, które są krótsze i grubsze niż w kręgach piersiowych i szyjnych." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_lędźwiowe",
+      "matura": true
+    },
+    "l4_beige_0": {
+      "description": "Kręg lędźwiowy L4 – wspiera odcinek lędźwiowy, przenosi ciężar ciała.",
+      "details": "Jeden z pięciu kręgów odcinka lędźwiowego kręgosłupa, które są największymi i najbardziej masywnymi kręgami, ponieważ są odpowiedzialne za przenoszenie ciężaru górnej części ciała na miednicę. Posiadają wyrostki poprzeczne i kolczyste, które są krótsze i grubsze niż w kręgach piersiowych i szyjnych." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_lędźwiowe",
+      "matura": true
+    },
+    "l5_beige_0": {
+      "description": "Kręg lędźwiowy L5 – największy kręg lędźwiowy, łączy kręgosłup z kością krzyżową.",
+      "details": "Jeden z pięciu kręgów odcinka lędźwiowego kręgosłupa, które są największymi i najbardziej masywnymi kręgami, ponieważ są odpowiedzialne za przenoszenie ciężaru górnej części ciała na miednicę. Posiadają wyrostki poprzeczne i kolczyste, które są krótsze i grubsze niż w kręgach piersiowych i szyjnych." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kręgi_lędźwiowe",
+      "matura": true
+    },
+    "Sacrum_beige_0": {
+      "description": "Kość krzyżowa – zrośnięte kręgi, łączy kręgosłup z miednicą.",
+      "details": "Składa się z pięciu zrośniętych ze sobą 5 kręgów krzyżowych (S1-S5),wyróżnia się w niej podstawę, powierzchnie przednią i tylną oraz wierzchołek oraz części boczne. Jest to odcinek krzyżowy kręgosłupa skłądający się z pięciu zrośniętych kręgów." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_krzyżowa",
+      "matura": true
+    },
+    "Coccyx_beige_0": {
+      "description": "Kość guziczna,Kość Ogonowa – szczątkowa część kręgosłupa, pozostałość ogona.",
+      "details":"Wchodzi w skład odcinka guzicznego kręgosłupa składjącego się zazwyczaj z 4 lub 5 zrośniętych ze sobą kręgów guzicznych. Występuję w postaci szczątkowej i z wiekiem ulega dalszemu zrośnięciu w kość ogonową(guziczną).Jest to osobnicza pozostałość ogona." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_guziczna",
+      "matura": true
+    },
+    "Sternum_beige_0": {
+      "description": "Mostek – płaska kość klatki piersiowej, miejsce przyczepu żeber i obojczyków.",
+      "details": "Nieparzysta długa płaska kość położona na przedniej stronie klatki piersiowej stanowiąca przednią część przedniej ściany klatki piersiowej.U dziecka składa się z trzech części: rękojeści, trzonu i wyrostka mieczykowatego, które z wiekiem zrastają się w jedną kość. Zawiera duże ilości szpiku kostnego czerwonego odpowiedzialnego za powstawanie krwinek czerwonych u ludzi dorosłych." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Mostek",
+      "matura": true
+    },
+    "Xiphoid_process_beige_0": {
+      "description": "Wyrostek mieczykowaty – dolna część mostka, punkt orientacyjny w anatomii.",
+      "details": "Jest to najmniejsza część mostka, stanowi  dolny koniec mostka, stanowi miejsce przyczepu dla mięśni brzucha. Wyrostek można wyczuć palcami pomiędzy żebrami. Jest to ważny punkt orientacyjny w anatomii człowieka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Wyrostek_mieczykowaty",
+      "matura": false
+    },
+    "l_clavicle_beige_0": {
+      "description": "Obojczyk lewy – łączy mostek z łopatką, stabilizuje obręcz barkową.",
+      "details": "Kość długa wchodząca w skład obręczy barkowej, łączy mostek z łopatką i stanowi jedyne połączenie szkieletu kończyny górnej ze szkieletem osiowym. Umożliwia ruchomość barku oraz stanowi ono miejsce przyczepu dla wielu mięśni." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Obojczyk",
+      "matura": true
+    },
+    "r_clavicle_beige_0": {
+      "description": "Obojczyk prawy – część obręczy barkowej, umożliwia ruchomość barku.",
+      "details": "Kość długa wchodząca w skład obręczy barkowej, łączy mostek z łopatką i stanowi jedyne połączenie szkieletu kończyny górnej ze szkieletem osiowym. Umożliwia ruchomość barku oraz stanowi ono miejsce przyczepu dla wielu mięśni." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Obojczyk",
+      "matura": true
+    },
+    "l_scapula_beige_0": {
+      "description": "Łopatka lewa – trójkątna kość grzbietu, łączy się z obojczykiem i ramieniem.",
+      "details": "Wchodzi w skład obręczy barkowej. Jest to kość płaska o trójkątnym kształcie, położona na tylnej ścianie klatki piersiowej. Łopatka łączy się z obojczykiem (tworząc staw barkowo-obojczykowy) oraz z kością ramienną (tworząc staw ramienny).",
+      "wiki": "https://pl.wikipedia.org/wiki/Łopatka",
+      "matura": true
+    },
+    "r_scapula_beige_0": {
+      "description": "Łopatka prawa – element obręczy barkowej, miejsce przyczepu mięśni ramienia.",
+      "details": "Wchodzi w skład obręczy barkowej. Jest to kość płaska o trójkątnym kształcie, położona na tylnej ścianie klatki piersiowej. Łopatka łączy się z obojczykiem (tworząc staw barkowo-obojczykowy) oraz z kością ramienną (tworząc staw ramienny).",
+      "wiki": "https://pl.wikipedia.org/wiki/Łopatka",
+      "matura": true
+    },
+    "l_humerus_beige_0": {
+      "description": "Kość ramienna lewa – kość długą ramienia, łączy bark z łokciem.",
+      "details": "Jest to najcięższa i najdłuższa kość kończyny górnej. Łączy się z łopatką w stawie ramiennym oraz z kośćmi przedramienia (kością promieniową i łokciową) w stawie łokciowym. Staw łokciowyjest stawem złożonym, ponieważ w jego budowie uczestniczą więcej niż dwie kości.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_ramienna",
+      "matura": true
+    },
+    "r_humerus_beige_0": {
+      "description": "Kość ramienna prawa – kość ramienia, uczestniczy w ruchach kończyny górnej.",
+      "details": "Jest to najcięższa i najdłuższa kość kończyny górnej. Łączy się z łopatką w stawie ramiennym oraz z kośćmi przedramienia (kością promieniową i łokciową) w stawie łokciowym. Staw łokciowyjest stawem złożonym, ponieważ w jego budowie uczestniczą więcej niż dwie kości.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_ramienna",
+      "matura": true
+    },
+    "l_radius_beige_0": {
+      "description": "Kość promieniowa lewa – jedna z kości przedramienia, umożliwia ruchy obrotowe ręki.",
+      "details": "Kość promieniowa jest to jedna z kości długich wchodzących w skład kości przedramienia obok kości łokciowej. Położona jest po stronia kciuka. Wyróżniamy w niej koniec bliższy, trzon oraz koniec dalszy." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_promieniowa",
+      "matura": true
+    },
+    "r_radius_beige_0": {
+      "description": "Kość promieniowa prawa – kość przedramienia po stronie kciuka.",
+      "details": "Kość promieniowa jest to jedna z kości długich wchodzących w skład kości przedramienia obok kości łokciowej. Położona jest po stronia kciuka. Wyróżniamy w niej koniec bliższy, trzon oraz koniec dalszy." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_promieniowa",
+      "matura": true
+    },
+    "l_ulna_beige_0": {
+      "description": "Kość łokciowa lewa – kość przedramienia po stronie małego palca, tworzy staw łokciowy.",
+      "details": "Kość łokciowa jest to jedna z kości długich wchodzących w skład kości przedramienia obok kości promieniowej.Wyróżniamy w niej koniec bliższy, trzon oraz koniec dalszy.Łączy się z kością ramienną za pomocą stawu ramienno-łokciowego oraz z kością promieniową tworząc staw promieniowo-łokciowy." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_łokciowa",
+      "matura": true
+    },
+    "r_ulna_beige_0": {
+      "description": "Kość łokciowa prawa – stabilizuje przedramię, współtworzy staw łokciowy.",
+      "details": "Kość łokciowa jest to jedna z kości długich wchodzących w skład kości przedramienia obok kości promieniowej.Wyróżniamy w niej koniec bliższy, trzon oraz koniec dalszy.Łączy się z kością ramienną za pomocą stawu ramienno-łokciowego oraz z kością promieniową tworząc staw promieniowo-łokciowy." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_łokciowa",
+      "matura": true
+    },
+    "l_trapezium_beige_0": {
+      "description": "Kość czworoboczna większa lewa – kość nadgarstka przy podstawie kciuka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_czworoboczna_większa",
+      "matura": false
+    },
+    "l_trapezoid_beige_0": {
+      "description": "Kość czworoboczna mniejsza lewa – mała kość nadgarstka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_czworoboczna_mniejsza",
+      "matura": false
+    },
+    "l_capitate_beige_0": {
+      "description": "Kość główkowata lewa – centralna kość nadgarstka, największa w szeregu dalszym.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_główkowata",
+      "matura": false
+    },
+    "l_hamate_beige_0": {
+      "description": "Kość haczykowata lewa – kość nadgarstka z charakterystycznym wyrostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_haczykowata",
+      "matura": false
+    },
+    "l_scaphoid_beige_0": {
+      "description": "Kość łódeczkowata lewa – kość nadgarstka często ulegająca złamaniom.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_łódeczkowata",
+      "matura": false
+    },
+    "l_lunate_beige_0": {
+      "description": "Kość księżycowata lewa – kość szeregu bliższego nadgarstka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_księżycowata",
+      "matura": false
+    },
+    "l_triquetral_beige_0": {
+      "description": "Kość trójgraniasta lewa – kość szeregu bliższego nadgarstka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_trójgraniasta",
+      "matura": false
+    },
+    "l_pisiform_beige_0": {
+      "description": "Kość grochowata lewa – mała, kulista kość nadgarstka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_grochowata",
+      "matura": false
+    },
+    "r_trapezium_beige_0": {
+      "description": "Kość czworoboczna większa prawa – przy podstawie kciuka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_czworoboczna_większa",
+      "matura": false
+    },
+    "r_trapezoid_beige_0": {
+      "description": "Kość czworoboczna mniejsza prawa – mała kość nadgarstka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_czworoboczna_mniejsza",
+      "matura": false
+    },
+    "r_capitate_beige_0": {
+      "description": "Kość główkowata prawa – centralna, największa kość szeregu dalszego nadgarstka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_główkowata",
+      "matura": false
+    },
+    "r_hamate_beige_0": {
+      "description": "Kość haczykowata prawa – kość nadgarstka z charakterystycznym wyrostkiem haczykowatym.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_haczykowata",
+      "matura": false
+    },
+    "r_scaphoid_beige_0": {
+      "description": "Kość łódeczkowata prawa – często ulegająca złamaniom w nadgarstku.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_łódeczkowata",
+      "matura": false
+    },
+    "r_lunate_beige_0": {
+      "description": "Kość księżycowata prawa – jedna z kości szeregu bliższego nadgarstka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_księżycowata",
+      "matura": false
+    },
+    "r_triquetral_beige_0": {
+      "description": "Kość trójgraniasta prawa – kość nadgarstka szeregu bliższego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_trójgraniasta",
+      "matura": false
+    },
+    "r_pisiform_beige_0": {
+      "description": "Kość grochowata prawa – mała, kulista kość szeregu bliższego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_grochowata",
+      "matura": false
+    },
+    "l_metacarpal1_beige_0": {
+      "description": "Kość śródręcza I lewa – podstawa kciuka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kości_śródręcza",
+      "matura": false
+    },
+    "l_metacarpal2_beige_0": {
+      "description": "Kość śródręcza II lewa – podstawa palca wskazującego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kości_śródręcza",
+      "matura": false
+    },
+    "l_metacarpal3_beige_0": {
+      "description": "Kość śródręcza III lewa – podstawa palca środkowego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kości_śródręcza",
+      "matura": false
+    },
+    "l_metacarpal4_beige_0": {
+      "description": "Kość śródręcza IV lewa – podstawa palca serdecznego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kości_śródręcza",
+      "matura": false
+    },
+    "l_metacarpal5_beige_0": {
+      "description": "Kość śródręcza V lewa – podstawa małego palca.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kości_śródręcza",
+      "matura": false
+    },
+    "r_metacarpal1_beige_0": {
+      "description": "Kość śródręcza I prawa – pod kciukiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kości_śródręcza",
+      "matura": false
+    },
+    "r_metacarpal2_beige_0": {
+      "description": "Kość śródręcza II prawa – pod palcem wskazującym.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kości_śródręcza",
+      "matura": false
+    },
+    "r_metacarpal3_beige_0": {
+      "description": "Kość śródręcza III prawa – pod palcem środkowym.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kości_śródręcza",
+      "matura": false
+    },
+    "r_metacarpal4_beige_0": {
+      "description": "Kość śródręcza IV prawa – pod palcem serdecznym.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kości_śródręcza",
+      "matura": false
+    },
+    "r_metacarpal5_beige_0": {
+      "description": "Kość śródręcza V prawa – pod małym palcem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kości_śródręcza",
+      "matura": false
+    },
+    "l_proximal_phalange1_beige_0": {
+      "description": "Paliczek bliższy I lewy – kciuk, część najbliżej dłoni.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_distal_phalange1_beige_0": {
+      "description": "Paliczek dalszy I lewy – koniec kciuka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_proximal_phalange2_beige_0": {
+      "description": "Paliczek bliższy II lewy – palec wskazujący, część najbliżej dłoni.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_intermediate_phalange2_beige_0": {
+      "description": "Paliczek środkowy II lewy – palec wskazujący.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_distal_phalange2_beige_0": {
+      "description": "Paliczek dalszy II lewy – koniec palca wskazującego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_proximal_phalange3_beige_0": {
+      "description": "Paliczek bliższy III lewy – palec środkowy, część najbliżej dłoni.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_intermediate_phalange3_beige_0": {
+      "description": "Paliczek środkowy III lewy – palec środkowy.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_distal_phalange3_beige_0": {
+      "description": "Paliczek dalszy III lewy – koniec palca środkowego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_proximal_phalange4_beige_0": {
+      "description": "Paliczek bliższy IV lewy – palec serdeczny, część najbliżej dłoni.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_intermediate_phalange4_beige_0": {
+      "description": "Paliczek środkowy IV lewy – palec serdeczny.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_distal_phalange4_beige_0": {
+      "description": "Paliczek dalszy IV lewy – koniec palca serdecznego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_proximal_phalange5_beige_0": {
+      "description": "Paliczek bliższy V lewy – mały palec, część najbliżej dłoni.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_intermediate_phalange5_beige_0": {
+      "description": "Paliczek środkowy V lewy – mały palec.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_distal_phalange5_beige_0": {
+      "description": "Paliczek dalszy V lewy – koniec małego palca.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_proximal_phalange1_beige_0": {
+      "description": "Paliczek bliższy I prawy – kciuk, część przy dłoni.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_distal_phalange1_beige_0": {
+      "description": "Paliczek dalszy I prawy – koniec kciuka.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_proximal_phalange2_beige_0": {
+      "description": "Paliczek bliższy II prawy – palec wskazujący, część przy dłoni.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_intermediate_phalange2_beige_0": {
+      "description": "Paliczek środkowy II prawy – palec wskazujący.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_distal_phalange2_beige_0": {
+      "description": "Paliczek dalszy II prawy – koniec palca wskazującego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_proximal_phalange3_beige_0": {
+      "description": "Paliczek bliższy III prawy – palec środkowy, część przy dłoni.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_intermediate_phalange3_beige_0": {
+      "description": "Paliczek środkowy III prawy – palec środkowy.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_distal_phalange3_beige_0": {
+      "description": "Paliczek dalszy III prawy – koniec palca środkowego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_proximal_phalange4_beige_0": {
+      "description": "Paliczek bliższy IV prawy – palec serdeczny, część przy dłoni.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_intermediate_phalange4_beige_0": {
+      "description": "Paliczek środkowy IV prawy – palec serdeczny.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_distal_phalange4_beige_0": {
+      "description": "Paliczek dalszy IV prawy – koniec palca serdecznego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_proximal_phalange5_beige_0": {
+      "description": "Paliczek bliższy V prawy – mały palec, część przy dłoni.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_intermediate_phalange5_beige_0": {
+      "description": "Paliczek środkowy V prawy – mały palec.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "r_distal_phalange5_beige_0": {
+      "description": "Paliczek dalszy V prawy – koniec małego palca.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki",
+      "matura": false
+    },
+    "l_femur_beige_0": {
+      "description": "Kość udowa lewa – najdłuższa i najmocniejsza kość ciała, łączy biodro z kolanem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_udowa",
+      "details": "U człowieka jest to najcięższa i najdłuższa z kości długich organizmu; mierząc prawie dokładnie 26% długości ciała człowieka, jest pomocnym wskaźnikiem rekonstrukcji szkieletowych.",
+      "matura": true
+    },
+    "r_femur_beige_0": {
+      "description": "Kość udowa prawa – przenosi ciężar ciała na podudzie.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_udowa",
+      "details": "U człowieka jest to najcięższa i najdłuższa z kości długich organizmu; mierząc prawie dokładnie 26% długości ciała człowieka, jest pomocnym wskaźnikiem rekonstrukcji szkieletowych.",
+      "matura": true
+    },
+    "l_patella_beige_0": {
+      "description": "Rzepka lewa (łac. patella) – trzeszczka w stawie kolanowym, chroni ścięgno mięśnia czworogłowego.",
+      "details": "Rzepka jest największą kością trzeszczką w ludzkim ciele. Ma kształt zbliżony do trójkąta, którego podstawa jest skierowana ku górze. Do jej podstawy przyczepia się ścięgno mięśnia czworogłowego uda, a od wierzchołka rzepki odchodzi więzadło rzepki, które łączy się z guzowatością kości piszczelowej. Rzepka zwiększa moment siły mięśnia czworogłowego uda i chroni staw kolanowy od przodu.",
+      "wiki": "https://pl.wikipedia.org/wiki/Rzepka",
+      "matura": true
+    },
+    "r_patella_beige_0": {
+      "description": "Rzepka prawa (łac. patella) – ułatwia ruchy kolana, chroni staw.",
+      "details": "Rzepka jest największą kością trzeszczką w ludzkim ciele. Ma kształt zbliżony do trójkąta, którego podstawa jest skierowana ku górze. Do jej podstawy przyczepia się ścięgno mięśnia czworogłowego uda, a od wierzchołka rzepki odchodzi więzadło rzepki, które łączy się z guzowatością kości piszczelowej. Rzepka zwiększa moment siły mięśnia czworogłowego uda i chroni staw kolanowy od przodu.",
+      "wiki": "https://pl.wikipedia.org/wiki/Rzepka",
+      "matura": true
+    },
+    "l_tibia_beige_0": {
+      "description": "Kość piszczelowa lewa(piszczel)(łac. tibia) – główna kość goleni, przenosi ciężar ciała.",
+      "details":"podstawoa kość goleni, Będąca położoną po stronie przyśrodkowej. Wyróżnia się w niej koniec bliższy, trzon oraz koniec dalszy. Kość piszczelowa łączy się z kością udową oraz z kością skokową." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_piszczelowa",
+      "matura": true
+    },
+    "r_tibia_beige_0": {
+      "description": "Kość piszczelowa prawa(piszczel)(łac. tibia) – największa kość podudzia, łączy się z udową i skokową.",
+      "details":"podstawoa kość goleni, Będąca położoną po stronie przyśrodkowej. Wyróżnia się w niej koniec bliższy, trzon oraz koniec dalszy. Kość piszczelowa łączy się z kością udową oraz z kością skokową. ",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_piszczelowa",
+      "matura": true
+    },
+    "l_fibula_beige_0": {
+      "description": "Kość strzałkowa lewa (strzałka) – cieńsza kość goleni, stabilizuje staw skokowy.",
+      "details": "Jest to jedna z kości kończyny dolnej, jest kością która posiada trzon oraz dwa końce: bliższy i dalszy. Bliższy koniec czyli główkę kości strzałkowej oraz dalszy czyli kostkę boczną. Kość strzałkowa łączy się z kością piszczelową oraz z kością skokową ale nie uczystnniczy w tworzeniu stawu kolanowego i bierze udział w tworzeniu bocznej części stawu skokowego." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_strzałkowa",
+      "matura": true
+    },
+    "r_fibula_beige_0": {
+      "description": "Kość strzałkowa prawa (strzałka) – boczna kość goleni, miejsce przyczepu mięśni.",
+      "details": "Jest to jedna z kości kończyny dolnej, jest kością która posiada trzon oraz dwa końce: bliższy i dalszy. Bliższy koniec czyli główkę kości strzałkowej oraz dalszy czyli kostkę boczną. Kość strzałkowa łączy się z kością piszczelową oraz z kością skokową ale nie uczystnniczy w tworzeniu stawu kolanowego i bierze udział w tworzeniu bocznej części stawu skokowego." ,
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_strzałkowa",
+      "matura": true
+    },
+    "l_calcaneus_beige_0": {
+      "description": "Kość piętowa lewa – największa kość stępu, tworzy piętę.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_piętowa",
+      "matura": true
+    },
+    "r_calcaneus_beige_0": {
+      "description": "Kość piętowa prawa – przenosi ciężar ciała na podłoże.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_piętowa",
+      "matura": true
+    },
+    "l_talus_beige_0": {
+      "description": "Kość skokowa lewa – łączy podudzie ze stopą, kluczowa dla ruchów skokowych.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_skokowa",
+      "matura": true
+    },
+    "r_talus_beige_0": {
+      "description": "Kość skokowa prawa – przenosi ciężar z piszczeli na stopę.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_skokowa",
+      "matura": true
+    },
+    "l_navicular_beige_0": {
+      "description": "Kość łódkowata lewa – kość stępu leżąca między skokową a klinowatymi.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_łódkowata_(stopa)",
+      "matura": false
+    },
+    "r_navicular_beige_0": {
+      "description": "Kość łódkowata prawa – element przyśrodkowy stępu.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_łódkowata_(stopa)",
+      "matura": false
+    },
+    "l_cuboid_beige_0": {
+      "description": "Kość sześcienna lewa – boczna kość stępu, współtworzy sklepienie stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_sześcienna",
+      "matura": false
+    },
+    "r_cuboid_beige_0": {
+      "description": "Kość sześcienna prawa – stabilizuje boczną stronę stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_sześcienna",
+      "matura": false
+    },
+    "l_medial_cuneiform_beige_0": {
+      "description": "Kość klinowata przyśrodkowa lewa – przy podstawie I kości śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_klinowata_przyśrodkowa",
+      "matura": false
+    },
+    "r_medial_cuneiform_beige_0": {
+      "description": "Kość klinowata przyśrodkowa prawa – element stępu przyśrodkowego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_klinowata_przyśrodkowa",
+      "matura": false
+    },
+    "l_intermediate_cuneiform_beige_0": {
+      "description": "Kość klinowata pośrednia lewa – leży między klinowatymi a II kością śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_klinowata_pośrednia",
+      "matura": false
+    },
+    "r_intermediate_cuneiform_beige_0": {
+      "description": "Kość klinowata pośrednia prawa – stabilizuje sklepienie stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_klinowata_pośrednia",
+      "matura": false
+    },
+    "l_lateral_cuneiform_beige_0": {
+      "description": "Kość klinowata boczna lewa – leży przy podstawie III kości śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_klinowata_boczna",
+      "matura": false
+    },
+    "r_lateral_cuneiform_beige_0": {
+      "description": "Kość klinowata boczna prawa – część stępu bocznego.",
+      "wiki": "https://pl.wikipedia.org/wiki/Kość_klinowata_boczna",
+      "matura": false
+    },
+    "l_metatarsal_1_beige_0": {
+      "description": "Kość śródstopia I lewa – przy paluchu.",
+      "wiki": "https://pl.wikipedia.org/wiki/%C5%9Ar%C3%B3dstopie",
+      "matura": false
+    },
+    "l_metatarsal_2_beige_0": {
+      "description": "Kość śródstopia II lewa – przy drugim palcu.",
+      "wiki": "https://pl.wikipedia.org/wiki/%C5%9Ar%C3%B3dstopie",
+      "matura": false
+    },
+    "l_metatarsal_3_beige_0": {
+      "description": "Kość śródstopia III lewa – przy palcu środkowym.",
+      "wiki": "https://pl.wikipedia.org/wiki/%C5%9Ar%C3%B3dstopie",
+      "matura": false
+    },
+    "l_metatarsal_4_beige_0": {
+      "description": "Kość śródstopia IV lewa – przy palcu serdecznym stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/%C5%9Ar%C3%B3dstopie",
+      "matura": false
+    },
+    "l_metatarsal_5_beige_0": {
+      "description": "Kość śródstopia V lewa – przy małym palcu stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/%C5%9Ar%C3%B3dstopie",
+      "matura": false
+    },
+    "r_metatarsal_1_beige_0": {
+      "description": "Kość śródstopia I prawa – przy paluchu.",
+      "wiki": "https://pl.wikipedia.org/wiki/%C5%9Ar%C3%B3dstopie",
+      "matura": false
+    },
+    "r_metatarsal_2_beige_0": {
+      "description": "Kość śródstopia II prawa – przy drugim palcu stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/%C5%9Ar%C3%B3dstopie",
+      "matura": false
+    },
+    "r_metatarsal_3_beige_0": {
+      "description": "Kość śródstopia III prawa – przy palcu środkowym stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/%C5%9Ar%C3%B3dstopie",
+      "matura": false
+    },
+    "r_metatarsal_4_beige_0": {
+      "description": "Kość śródstopia IV prawa – przy palcu serdecznym stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/%C5%9Ar%C3%B3dstopie",
+      "matura": false
+    },
+    "r_metatarsal_5_beige_0": {
+      "description": "Kość śródstopia V prawa – przy małym palcu stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/%C5%9Ar%C3%B3dstopie",
+      "matura": false
+    },
+    "l_proximal_phalange_1_beige_0": {
+      "description": "Paliczek bliższy I lewej stopy (paluch) – część najbliżej śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_distal_phalange_1_beige_0": {
+      "description": "Paliczek dalszy I lewej stopy (paluch) – koniec palucha.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_proximal_phalange_2_beige_0": {
+      "description": "Paliczek bliższy II lewej stopy – część najbliżej śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_intermediate_phalange_2_beige_0": {
+      "description": "Paliczek środkowy II lewej stopy – drugi palec stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_distal_phalange_2_beige_0": {
+      "description": "Paliczek dalszy II lewej stopy – koniec drugiego palca.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_proximal_phalange_3_beige_0": {
+      "description": "Paliczek bliższy III lewej stopy – część najbliżej śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_intermediate_phalange_3_beige_0": {
+      "description": "Paliczek środkowy III lewej stopy – trzeci palec stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_distal_phalange_3_beige_0": {
+      "description": "Paliczek dalszy III lewej stopy – koniec trzeciego palca.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_proximal_phalange_4_beige_0": {
+      "description": "Paliczek bliższy IV lewej stopy – część najbliżej śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_intermediate_phalange_4_beige_0": {
+      "description": "Paliczek środkowy IV lewej stopy – czwarty palec stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_distal_phalange_4_beige_0": {
+      "description": "Paliczek dalszy IV lewej stopy – koniec czwartego palca.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_proximal_phalange_5_beige_0": {
+      "description": "Paliczek bliższy V lewej stopy – część najbliżej śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_intermediate_phalange_5_beige_0": {
+      "description": "Paliczek środkowy V lewej stopy – piąty palec stopy (mały palec stopy).",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_distal_phalange_5_beige_0": {
+      "description": "Paliczek dalszy V lewej stopy – koniec piątego palca.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_proximal_phalange_1_beige_0": {
+      "description": "Paliczek bliższy I prawej stopy (paluch) – część najbliżej śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_distal_phalange_1_beige_0": {
+      "description": "Paliczek dalszy I prawej stopy (paluch) – koniec palucha.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_proximal_phalange_2_beige_0": {
+      "description": "Paliczek bliższy II prawej stopy – część najbliżej śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_intermediate_phalange_2_beige_0": {
+      "description": "Paliczek środkowy II prawej stopy – drugi palec stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_distal_phalange_2_beige_0": {
+      "description": "Paliczek dalszy II prawej stopy – koniec drugiego palca.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_proximal_phalange_3_beige_0": {
+      "description": "Paliczek bliższy III prawej stopy – część najbliżej śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_intermediate_phalange_3_beige_0": {
+      "description": "Paliczek środkowy III prawej stopy – trzeci palec stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_distal_phalange_3_beige_0": {
+      "description": "Paliczek dalszy III prawej stopy – koniec trzeciego palca.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_proximal_phalange_4_beige_0": {
+      "description": "Paliczek bliższy IV prawej stopy – część najbliżej śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_intermediate_phalange_4_beige_0": {
+      "description": "Paliczek środkowy IV prawej stopy – czwarty palec stopy.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_distal_phalange_4_beige_0": {
+      "description": "Paliczek dalszy IV prawej stopy – koniec czwartego palca.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_proximal_phalange_5_beige_0": {
+      "description": "Paliczek bliższy V prawej stopy – część najbliżej śródstopia.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_intermediate_phalange_5_beige_0": {
+      "description": "Paliczek środkowy V prawej stopy – piąty palec stopy (mały palec stopy).",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "r_distal_phalange_5_beige_0": {
+      "description": "Paliczek dalszy V prawej stopy – koniec piątego palca.",
+      "wiki": "https://pl.wikipedia.org/wiki/Paliczki_stopy",
+      "matura": false
+    },
+    "l_oscoxa_beige_0": {
+      "description": "Kość miedniczna lewa – tworzy miednicę, łączy kręgosłup z kośćmi udowymi, miejsce przyczepu mięśni.",
+      "details": "Kość miednicza składa się z trzech kości zrośniętych ze sobą: kości biodrowej, kulszowej i łonowej. U dzieci są wyraźnie oddzielone warstwami chrząstki, które z czasem zrastają się w jedną kość. Jest miejscem w którym często pobiera się szpik kostny do badań, ponieważ jest to kość duża i łatwo dostępna oraz zawiera dużo szpiku kostnego czerwonego odpowiedzialnego za produkcję czerwonych i białych krwinek oraz płytek krwi.",
+      "wiki": "https://pl.wikipedia.org/wiki/Ko%C5%9B%C4%87_miedniczna",
+      "matura": true
+    },
+    "r_oscoxa_beige_0": {
+      "description": "Kość miedniczna prawa – element miednicy, wspiera tułów i przenosi ciężar na kończyny dolne.",
+      "details": "Kość miednicza składa się z trzech kości zrośniętych ze sobą: kości biodrowej, kulszowej i łonowej. U dzieci są wyraźnie oddzielone warstwami chrząstki, które z czasem zrastają się w jedną kość. Jest miejscem w którym często pobiera się szpik kostny do badań, ponieważ jest to kość duża i łatwo dostępna oraz zawiera dużo szpiku kostnego czerwonego odpowiedzialnego za produkcję czerwonych i białych krwinek oraz płytek krwi.",
+      "wiki": "https://pl.wikipedia.org/wiki/Ko%C5%9B%C4%87_miedniczna",
+      "matura": true
+    },
+    "sesamoids_beige_0": {
+      "description": "Kości trzeszczki lewej stopy – małe kości w ścięgnach, poprawiają mechanikę stawów.",
+      "wiki": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci_trzeszczki",
+      "matura": false
+    },
+    "sesamoids001_beige_0": {
+      "description": "Kości trzeszczki prawej stopy – małe kości sesamoidalne w stopie, wspomagają ruchy.",
+      "wiki": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci_trzeszczki",
+      "matura": false
+    },
+    "l_rib1_beige_0": {
+      "description": "Żebro lewe I – łączy się z kręgosłupem piersiowym i mostkiem, wspiera klatkę piersiową.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "l_rib2_beige_0": {
+      "description": "Żebro lewe II – łączy się z kręgosłupem piersiowym i mostkiem, wspiera klatkę piersiową.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "l_rib3_beige_0": {
+      "description": "Żebro lewe III – prawdziwe żebro, łączy się z mostkiem poprzez chrząstkę.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "l_rib4_beige_0": {
+      "description": "Żebro lewe IV – prawdziwe żebro, wspiera strukturę klatki piersiowej.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "l_rib5_beige_0": {
+      "description": "Żebro lewe V – prawdziwe żebro, łączy się z mostkiem.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "l_rib6_beige_0": {
+      "description": "Żebro lewe VI – prawdziwe żebro, wspiera klatkę piersiową.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "l_rib7_beige_0": {
+      "description": "Żebro lewe VII – prawdziwe żebro, łączy się z mostkiem poprzez chrząstkę.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "l_rib8_beige_0": {
+      "description": "Żebro lewe VIII – żebro rzekome, łączy się z chrząstką żebra powyżej.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pary od óśmej do dziesiątej to żebra rzekome, które łączą się z mostkiem poprzez chrząstkę żebra powyżej ",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "l_rib9_beige_0": {
+      "description": "Żebro lewe IX – żebro rzekome, wspiera klatkę piersiową.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pary od óśmej do dziesiątej to żebra rzekome, które łączą się z mostkiem poprzez chrząstkę żebra powyżej ",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "l_rib10_beige_0": {
+      "description": "Żebro lewe X – żebro rzekome, łączy się z chrząstką powyżej.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pary od óśmej do dziesiątej to żebra rzekome, które łączą się z mostkiem poprzez chrząstkę żebra powyżej ",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "l_rib11_beige_0": {
+      "description": "Żebro lewe XI – żebro wolne, nie łączy się z mostkiem.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pary od dziesiątej do dwunastej to żebra wolne, które nie łączą się z mostkiem ani chrząstkami innych żeber, ale kończą się swobodnie w mieśniach brzucha.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "l_rib12_beige_0": {
+      "description": "Żebro lewe XII – żebro wolne, najkrótsze, nie łączy się z mostkiem.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pary od dziesiątej do dwunastej to żebra wolne, które nie łączą się z mostkiem ani chrząstkami innych żeber, ale kończą się swobodnie w mieśniach brzucha.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "r_rib1_beige_0": {
+      "description": "Żebro prawe I – łączy się z kręgosłupem piersiowym i mostkiem, wspiera klatkę piersiową.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "r_rib2_beige_0": {
+      "description": "Żebro prawe II – łączy się z kręgosłupem piersiowym i mostkiem, wspiera klatkę piersiową.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "r_rib3_beige_0": {
+      "description": "Żebro prawe III – prawdziwe żebro, łączy się z mostkiem poprzez chrząstkę.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "r_rib4_beige_0": {
+      "description": "Żebro prawe IV – prawdziwe żebro, wspiera strukturę klatki piersiowej.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "r_rib5_beige_0": {
+      "description": "Żebro prawe V – prawdziwe żebro, łączy się z mostkiem.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "r_rib6_beige_0": {
+      "description": "Żebro prawe VI – prawdziwe żebro, wspiera klatkę piersiową.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "r_rib7_beige_0": {
+      "description": "Żebro prawe VII – prawdziwe żebro, łączy się z mostkiem poprzez chrząstkę.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pierwsze siedem par to żebra prawdziwe łączące się za pomocą swojej własnej chrząstki z mostkiem.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "r_rib8_beige_0": {
+      "description": "Żebro prawe VIII – żebro rzekome, łączy się z chrząstką żebra powyżej.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pary od óśmej do dziesiątej to żebra rzekome, które łączą się z mostkiem poprzez chrząstkę żebra powyżej ",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "r_rib9_beige_0": {
+      "description": "Żebro prawe IX – żebro rzekome, wspiera klatkę piersiową.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pary od óśmej do dziesiątej to żebra rzekome, które łączą się z mostkiem poprzez chrząstkę żebra powyżej ",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "r_rib10_beige_0": {
+      "description": "Żebro prawe X – żebro rzekome, łączy się z chrząstką powyżej.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. Żebra mają podobną budowę, ponieważ każde jest zbudowane z tylnej dłuższej części oraz przedniej krótszej części chrzęstnej. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pary od óśmej do dziesiątej to żebra rzekome, które łączą się z mostkiem poprzez chrząstkę żebra powyżej ",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "r_rib11_beige_0": {
+      "description": "Żebro prawe XI – żebro wolne, nie łączy się z mostkiem.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pary od dziesiątej do dwunastej to żebra wolne, które nie łączą się z mostkiem ani chrząstkami innych żeber, ale kończą się swobodnie w mieśniach brzucha.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    },
+    "r_rib12_beige_0": {
+      "description": "Żebro prawe XII – żebro wolne, najkrótsze, nie łączy się z mostkiem.",
+      "details": "Żebra to płaskie, zakrzywione kości tworzące klatkę piersiową. U człowieka jest ich 12 par, które chronią narządy wewnętrzne, Pary od dziesiątej do dwunastej to żebra wolne, które nie łączą się z mostkiem ani chrząstkami innych żeber, ale kończą się swobodnie w mieśniach brzucha.",
+      "wiki": "https://pl.wikipedia.org/wiki/Żebro",
+      "matura": true
+    }
+  }
+}

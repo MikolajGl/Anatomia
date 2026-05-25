@@ -1,0 +1,99 @@
+{
+    "questions": [
+        {
+            "type": "model",
+            "question": "Wskaż kość promieniową (radius).",
+            "correct_bone": "l_radius_beige_0"
+        },
+        {
+            "type": "model",
+            "question": "Wskaż kość łokciową (ulna).",
+            "correct_bone": "l_ulna_beige_0"
+        },
+        {
+            "type": "abcd",
+            "question": "Która kość należy do kości przedramienia?",
+            "answers": {
+                "A": "Kość ramienna",
+                "B": "Kość promieniowa",
+                "C": "Kość śródręcza",
+                "D": "Kość nadgarstka"
+            },
+            "correct": "B"
+        },
+        {
+            "type": "tf",
+            "question": "Kość łokciowa znajduje się po stronie małego palca.",
+            "answers": {
+                "A": "Fałsz",
+                "B": "Prawda"
+            },
+            "correct": "Prawda"
+        },
+        {
+            "type": "abcd",
+            "question": "Jakim typem stawu są połączone kości palców (paliczki)?",
+            "answers": {
+                "A": "Kulisty",
+                "B": "Zawiasowy",
+                "C": "Siodełkowaty",
+                "D": "Obrotowy"
+            },
+            "correct": "B"
+        },
+        {
+            "type": "abcd",
+            "question": "Jakim typem stawu jest staw łokciowy?",
+            "answers": {
+                "A": "Kulisty",
+                "B": "Zawiasowy",
+                "C": "Siodełkowaty",
+                "D": "Obrotowy"
+            },
+            "correct": "B"
+        },
+        {
+            "type": "abcd",
+            "question": "Czym różni się staw prosty od złożonego?",
+            "answers": {
+                "A": "Staw prosty łączy więcej niż dwie kości, staw złożony łączy dwie",
+                "B": "Staw prosty ma jedną jamę stawową, złożony może mieć więcej niż jedną",
+                "C": "Staw prosty łączy dwie kości, złożony więcej niż dwie lub ma więcej niż jedną jamę stawową",
+                "D": "Nie różnią się"
+            },
+            "correct": "C"
+        },
+        {
+            "type": "model",
+            "question": "Wskaż łopatkę (scapula).",
+            "correct_bone": "l_scapula_beige_0"
+        },
+        {
+            "type": "model",
+            "question": "Wskaż obojczyk (clavicle).",
+            "correct_bone": "l_clavicle_beige_0"
+        },
+        {
+            "type": "abcd",
+            "question": "Co jest największą kością w ręce?",
+            "answers": {
+                "A": "Kość łokciowa",
+                "B": "Kość promieniowa",
+                "C": "Kość ramienna",
+                "D": "Kość śródręcza"
+            },
+            "correct": "C"
+        },
+        {
+            "type": "abcd",
+            "question": "Jakie typy stawów występują w ręce i gdzie się znajdują?",
+            "answers": {
+                "A": "Kulisty - bark, Zawiasowy - paliczki, Obrotowy - przedramię",
+                "B": "Kulisty - nadgarstek, Zawiasowy - łokieć, Obrotowy - śródręcze",
+                "C": "Kulisty - bark, Siodełkowaty - kciuk, Zawiasowy - paliczki, Obrotowy - promieniowo-łokciowy, Płaskie - nadgarstek",
+                "D": "Kulisty - kciuk, Zawiasowy - paliczki, Siodełkowaty - łokieć"
+            },
+            "correct": "C"
+        }
+    ]
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Wyniki quizów</title>
+  <style>
+    body { 
+      font-family: Arial; 
+      background: #1e2a38;
+      color: white; 
+      text-align: center;
+      margin: 0; 
+      padding: 40px; 
+    }
+    
+    .end-btn {
+      background: #2c3e50;
+      position:absolute;
+      color: rgb(35, 171, 212);
+      border: none;
+      bottom: 20px;
+      width: 130px;
+      height: 40px;
+      left: 20px;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    
+    #logoutBtn {
+      left: 20px;
+      bottom: 70px;
+    }
+    
+    .end-btn:hover {
+      background: #34495e;
+      transform: translateY(-5px);
+    }
+
+    .quiz-section {
+      background: #2c3e50;
+      padding: 20px;
+      margin: 20px auto;
+      border-radius: 10px;
+      max-width: 600px;
+      text-align: left;
+    }
+
+    .quiz-section h2 {
+      color: rgb(35, 171, 212);
+      margin-bottom: 15px;
+    }
+
+    .result-item {
+      padding: 10px;
+      margin: 5px 0;
+      background: #1e2a38;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .result-item:hover {
+      background: #34495e;
+    }
+
+    .details {
+      display: none;
+      margin-top: 10px;
+      padding: 10px;
+      background: #243447;
+      border-radius: 5px;
+    }
+
+    .question-item {
+      padding: 8px;
+      margin: 5px 0;
+      border-left: 3px solid #555;
+      background: #1e2a38;
+    }
+
+    .correct {
+      border-left-color: #4ade80;
+    }
+
+    .wrong {
+      border-left-color: #f87171;
+    }
+  </style>
+</head>
+<body>
+  <h1>Twoje wyniki quizów</h1>
+  <button id="logoutBtn" class="end-btn">Wyloguj się</button>
+  <button id="dashboardBtn" class="end-btn" onclick="dashboard()">Menu Główne</button>
+  <div id="resultsContainer"></div>
+  <script type="module" src="auth.js"></script>
+  <script type="module">
+    import { getQuizResults, auth } from './auth.js'; 
+    import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+    onAuthStateChanged(auth, async (user) => {
+      if (!user) return;
+      const container = document.getElementById('resultsContainer');
+      const spineResults = await getQuizResults("spine");
+      let spineHTML = '<div class="quiz-section"><h2>Quiz: Spine</h2>';
+      
+      if (spineResults.length === 0) {
+        spineHTML += '<p>Brak wyników</p>';
+      } else {
+        spineResults.forEach((wynik, index) => {
+          spineHTML += `
+            <div class="result-item" onclick="toggleDetails('spine-${index}')">
+              ${index + 1}. podejście: ${wynik.score}/${wynik.total} punktów | 
+              Czas: ${wynik.totalTime}<div id="spine-${index}" class="details">
+                 ${createQuestionsList(wynik.results)}
+              </div>
+            </div>
+          `;
+        });
+      }
+      spineHTML += '</div>';
+      const handResults = await getQuizResults("hand");
+      let handHTML = '<div class="quiz-section"><h2>Quiz: Hand</h2>';
+      if (handResults.length === 0) {
+        handHTML += '<p>Brak wyników</p>';
+      } else {
+        handResults.forEach((wynik, index) => {
+          handHTML += `
+            <div class="result-item" onclick="toggleDetails('hand-${index}')">
+             ${index + 1}. podejście: ${wynik.score}/${wynik.total} punktów | Czas: ${wynik.totalTime}
+            <div id="hand-${index}" class="details">
+            ${createQuestionsList(wynik.results)}
+            </div>
+            </div>
+          `;
+        });
+      }
+      handHTML += '</div>';
+      container.innerHTML = spineHTML + handHTML;
+    });
+function createQuestionsList(results) {
+      let html = '';
+      results.forEach((item, i) => {
+        const cssClass = item.isCorrect ? 'correct' : 'wrong';
+        const status = item.isCorrect ? '✓ Dobrze' : '✗ Źle';
+        html += `
+          <div class="question-item ${cssClass}">
+          <strong>${i + 1}. ${item.question}</strong><br>
+          Status: ${status}<br>
+          Twoja odpowiedź: ${item.userAnswer || 'Brak'}<br>
+          Poprawna odpowiedź: ${item.correctAnswer || 'N/A'}
+          </div>
+        `;
+      });
+      return html;  }
+    window.toggleDetails = function(id) {
+      const element = document.getElementById(id);
+      if (element.style.display === 'none' || element.style.display === '') {
+        element.style.display = 'block';
+      } else {
+        element.style.display = 'none';
+      }
+    }
+  </script>
+  <script>
+    function dashboard() {
+      window.location.href = "dashboard.html";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Szkielet 3D z panelem</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/loaders/GLTFLoader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/controls/OrbitControls.js"></script>
+  <script type="module" src="auth.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body { margin: 0; overflow: hidden; font-family: sans-serif; }
+    canvas { display: block; }
+
+    body {
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Open Sans', sans-serif;
+  background: #1e1e2e; 
+  color: #ffffff;
+}
+
+#sidePanel {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 220px;
+  height: calc(100%);
+  background: #2b3a4b;
+  border-radius: 6px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  padding: 15px;
+  overflow-y: auto;
+}
+
+#sidePanel h3 {
+  font-size: 18px;
+  margin-bottom: 0px;
+  color: #fff;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding-bottom: 5px;
+}
+
+#bone-info-panel {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  width: 350px;
+  background: rgba(30, 30, 30, 0.9);
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+#bone-info-panel h2 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+}
+#bone-info-panel p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+#helpPanel {
+  position: absolute;
+  bottom: 20px;
+  left: 240px; 
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  max-width: 220px;
+  font-family: 'Open Sans', open;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  z-index: 20;
+}
+
+#helpPanel h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding-bottom: 4px;
+}
+
+#helpPanel ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+#helpPanel li {
+  margin: 4px 0;
+  line-height: 1.3;
+}
+
+
+#sidePanel label {
+  display: flex;
+  align-items: center;
+  margin: 8px 0;
+  cursor: pointer;
+  color: #ddd;
+  font-size: 19px;
+  transition: color 0.2s;
+}
+
+#sidePanel label:hover {
+  color: #fff;}
+
+.control-btn {
+  position: absolute;
+  background: rgba(255,255,255,0.15);
+  border: none;
+  border-radius: 50%;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  transition: background 0.2s;
+}
+.control-btn:hover {
+  background: #4cafef;
+}
+    #btnCenter { bottom: 70px; right: 35px; transform: translateX(-50%); }
+    #btnRotateLeft { bottom: 70px; right: 103px; }
+    #btnRotateRight { bottom: 70px; right: 10px; }
+    #btnZoomIn { bottom: 120px; right: 61px; }
+    #btnZoomOut { bottom: 20px; right: 61px; }
+    #Reset{ bottom: 20px; right: 155px; }
+
+    #info {
+      position: absolute;
+      top: 10px; left: 220px; 
+      background: rgba(0,0,0,0.6);
+      color: #cfd8dc;
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 14px;
+      pointer-events: none;
+      z-index: 15;
+    }
+ #dashboard-btn {
+      position: absolute;
+      bottom: 30px;
+      left: 20px;
+      width: 40px;
+      height: 40px;
+    }
+    .panel-buttons {
+  position: absolute;
+  bottom: 50px;
+  left: 15px;
+  width: calc(100% - 30px); 
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.panel-buttons .end-btn {
+  width: 100%;
+  text-align: center;
+  font-size: 16px;
+  padding: 10px;
+  border-radius: 6px;
+  background: #3d5b7e;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.panel-buttons .end-btn:hover {
+  background: #527aa3;
+  transform: translateY(-2px);
+}
+    
+    #objList { font-size: 12px; color: #fff; max-height: 200px; overflow:auto; margin-top:6px; }
+    #objList div { padding:2px 0; border-bottom: 1px dashed rgba(255,255,255,0.06); }
+  </style>
+</head>
+<script type="module">
+  import { logout } from "./auth.js";
+  document.getElementById("logoutBtn").addEventListener("click", logout);
+</script>
+<div id="helpPanel">
+  <h4>Sterowanie</h4>
+  <ul>
+    <li><b>LPM</b> - zaznacz kość i pokaż opis</li>
+    <li><b>PPM</b> - ukryj klikniętą kość</li>
+    <li><b>Scroll</b> - przybliż/oddal</li>
+    <li><b>Przeciągnij myszą</b> - obrót widoku</li>
+    <li><b>Przyciski w rogu</b> - reset, obrót, zoom</li>
+    <li><b>Checkboxy</b> - pokaż/ukryj części</li>
+  </ul>
+</div>
+
+<body>
+  <div id="sidePanel">
+  <h3>Widoczność części</h3>
+  <label><input type="checkbox" id="chkGlowa" checked> Głowa</label><br>
+  <label><input type="checkbox" id="chkTulow" checked> Tułów</label><br>
+  <div style="margin-left:5px;">
+    <label><input type="checkbox" id="chkKregoslup" checked> Kręgosłup</label><br>
+  </div>
+
+  <label><input type="checkbox" id="chkRekaP" checked> Prawa ręka</label><br>
+  <div style="margin-left:5px;">
+    <label><input type="checkbox" id="chkDlonP" checked> Dłoń prawa</label><br>
+  </div>
+
+  <label><input type="checkbox" id="chkRekaL" checked> Lewa ręka</label><br>
+  <div style="margin-left:5px;">
+    <label><input type="checkbox" id="chkDlonL" checked> Dłoń lewa</label><br>
+  </div>
+
+  <label><input type="checkbox" id="chkNogaP" checked> Prawa noga</label><br>
+  <label><input type="checkbox" id="chkNogaL" checked> Lewa noga</label><br>
+   <div class="panel-buttons">
+    <button id="dashboardBtn" class="end-btn" onclick="dashboard()">Menu Główne</button>
+    <button id="logoutBtn" class="end-btn">Wyloguj się</button>
+  </div>
+</div>
+
+<div id="bone-info-panel">
+  <h2 id="bone-name">Wybierz kość</h2>
+  <p id="bone-description">Tutaj pojawi się opis wybranej kości.</p>
+</div>
+
+  <button id="btnCenter" class="control-btn">(•)</button>
+  <button id="btnRotateLeft" class="control-btn">←</button>
+  <button id="btnRotateRight" class="control-btn">→</button>
+  <button id="btnZoomIn" class="control-btn">+</button>
+  <button id="btnZoomOut" class="control-btn">-</button>
+  <button id="Reset" class="control-btn">⟲</button>
+  <script>
+    const Bonecolor = 0x8C8D81;
+    // --- scena i renderer ---
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(60, window.innerWidth/window.innerHeight, 0.1, 1000);
+    camera.position.set(0, -2, 10);
+
+    const renderer = new THREE.WebGLRenderer({antialias:true});
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setClearColor(0x1e2a38);
+    document.body.appendChild(renderer.domElement);
+
+    const controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.05;
+    controls.enablePan = true;
+    controls.minDistance = 0.5;
+    controls.maxDistance = 2;
+
+    // światła
+    const hemi = new THREE.HemisphereLight(0xffffff, 0x444444, 1);
+    scene.add(hemi);
+    const dir = new THREE.DirectionalLight(0xffffff, 0.8);
+    dir.position.set(5,10,7.5);
+    scene.add(dir);
+
+    // raycaster
+    const raycaster = new THREE.Raycaster();
+    const mouse = new THREE.Vector2();
+    const infoBox = document.getElementById("info");
+
+    let model = null;
+    let initialCameraPos = null, initialTarget = null, initialModelRot = null;
+
+  
+// --- loader ---
+const loader = new THREE.GLTFLoader();
+loader.load("human.glb", 
+  function(gltf) {
+    model = gltf.scene;
+    
+    // klonujemy materiały żeby móc zmieniać kolor podczas kliknięć
+    model.traverse((child) => {
+      if (child.isMesh) {
+        child.material = child.material.clone();
+        try { 
+          child.material.color.set(0x8C8D81); 
+        } catch(e) {}
+      }
+    });
+
+    scene.add(model);
+
+    // dopasuj kamerę i controls.target do modelu
+    const box = new THREE.Box3().setFromObject(model);
+    const center = box.getCenter(new THREE.Vector3());
+    const size = box.getSize(new THREE.Vector3());
+    camera.position.set(center.x, center.y * -size.y, center.z + size.z*5.2);
+    controls.target.copy(center);
+    controls.update();
+
+    initialCameraPos = camera.position.clone();
+    initialTarget = controls.target.clone(); 
+    initialModelRot = model.rotation.clone();
+
+    initVisibilityControls();
+  },
+  undefined,
+  function(err) {
+    console.error("Błąd ładowania modelu:", err);
+    alert("Błąd ładowania human.glb");
+  }
+);
+
+    function centerView() {
+      if (!model) return;
+      const box = new THREE.Box3().setFromObject(model);
+      const center = box.getCenter(new THREE.Vector3());
+      camera.lookAt(center);
+      controls.target.copy(center);
+      controls.update();
+    }
+
+    function rotateModel(angleDeg) {
+      if (!model) return;
+      model.rotation.y += angleDeg * Math.PI / 180;
+    }
+
+    function zoomCamera(delta) {
+      const dir = new THREE.Vector3();
+      camera.getWorldDirection(dir);
+      camera.position.x += dir.x * delta;
+      camera.position.y += dir.y * delta;
+      camera.position.z += dir.z * delta;
+      controls.update();
+    }
+
+    document.getElementById("btnCenter").addEventListener("click", centerView);
+    document.getElementById("btnRotateLeft").addEventListener("click", () => rotateModel(-30));
+    document.getElementById("btnRotateRight").addEventListener("click", () => rotateModel(30));
+    document.getElementById("btnZoomIn").addEventListener("click", () => zoomCamera(-0.25));
+    document.getElementById("btnZoomOut").addEventListener("click", () => zoomCamera(0.25));
+    document.getElementById("Reset").addEventListener("click", () => {
+      if (!model) return;
+      camera.position.copy(initialCameraPos);
+      controls.target.copy(initialTarget);
+      controls.update();
+      model.rotation.copy(initialModelRot);
+      // reset checkboxów
+      document.querySelectorAll("#sidePanel input[type=checkbox]").forEach(chk => chk.checked = true);
+      model.traverse(child => { child.visible = true; });
+      model.traverse((child) => {if (child.isMesh) {child.material = child.material.clone();
+        try { 
+          child.material.color.set(0x8C8D81); 
+        } catch(e) {} } });
+
+    });
+
+let boneNameMap = {};
+let boneDescriptions ={};
+
+fetch("boneNameMap.json")
+  .then(response => response.json())
+  .then(data => {
+    boneNameMap = data.boneNameMap;
+    console.log("Załadowano bone map:", boneNameMap);
+  })
+  .catch(err => console.error("Błąd wczytywania boneMap.json:", err));
+
+    
+fetch("boneDescMap.json")
+  .then(response => response.json())
+  .then(data => {
+    boneDescriptions = data.boneDescriptions;
+    console.log("Załadowano bone map:", boneDescriptions);
+  })
+  .catch(err => console.error("Błąd wczytywania boneMap.json:", err));
+
+    window.addEventListener("pointerdown", (event) => {
+      if (event.target !== renderer.domElement) return;
+      if(!model) return;
+      mouse.x = (event.clientX / window.innerWidth) * 2 - 1;
+      mouse.y = -(event.clientY / window.innerHeight) * 2 + 1;
+      raycaster.setFromCamera(mouse, camera);
+      const intersects = raycaster.intersectObjects(model.children, true).filter(obj => obj.object.visible);
+
+      if (intersects.length > 0) {
+        const clicked = intersects[0].object;
+
+        if (clicked.material) {
+          const oldColor = clicked.material.color.clone();
+          clicked.material.color.set(0xff0000);
+          setTimeout(() => { clicked.material.color.copy(oldColor); }, 800);
+        }
+        const boneNameEl = document.getElementById("bone-name");
+        const boneDescEl = document.getElementById("bone-description");
+        const clickedName = clicked.name || "Nieznany obiekt";
+        const prettyName = boneNameMap[clickedName] || clickedName;
+        boneNameEl.textContent = prettyName;
+        const norm = clickedName;
+        console.log("Załadowano bone map:", norm);
+        boneDescEl.textContent = boneDescriptions[norm] || "Brak opisu dla tej kości.";
+const boneData = boneDescriptions[norm];
+if (boneData) {
+  boneDescEl.innerHTML = `
+    <p>${boneData.description}</p>
+    <p>${boneData.details}</p>
+    <p><a href="${boneData.wiki}" target="_blank">Wikipedia</a></p>
+    <p><strong>Matura:</strong> ${boneData.matura ? "ważne" : "mniej istotne"}</p>
+  `;
+} else {
+  boneDescEl.textContent = "Brak opisu dla tej kości.";
+}}});
+
+   const checkboxToPossibleNames = {
+  'chkGlowa':      ['Head'],
+  'chkTulow':      ['Chest'],
+  
+  'chkRekaP':      ['R_Hand_Upper'],
+  'chkDlonP':      ['R_Hand'],
+
+  'chkRekaL':      ['L_Hand_Upper'],
+  'chkDlonL':      ['L_Hand'], 
+
+  'chkNogaP':      ['R_Leg'],
+  'chkNogaL':      ['L_Leg'],
+  'chkKregoslup':  ['Spine']
+};
+
+const checkboxHierarchy = {
+  'chkRekaP': ['chkDlonP'],
+  'chkRekaL': ['chkDlonL'],
+  'chkTulow': ['chkKregoslup']
+};
+
+
+ function initVisibilityControls() {
+  if (!model) return;
+
+  // Głowa
+  document.getElementById("chkGlowa").addEventListener("change", () => {
+    const part = model.getObjectByName("Head");
+    if (part) part.visible = chkGlowa.checked;
+  });
+
+  // Tułów
+  document.getElementById("chkTulow").addEventListener("change", () => {
+    const part = model.getObjectByName("Chest");
+    if (part) part.visible = chkTulow.checked;
+  });
+
+  // Kręgosłup
+  document.getElementById("chkKregoslup").addEventListener("change", () => {
+    const part = model.getObjectByName("Spine");
+    if (part) part.visible = chkKregoslup.checked;
+  });
+
+  // Prawa ręka
+  document.getElementById("chkRekaP").addEventListener("change", () => {
+    const part = model.getObjectByName("R_Hand_Upper");
+    if (part) part.visible = chkRekaP.checked;
+  });
+
+  // Prawa dłoń
+  document.getElementById("chkDlonP").addEventListener("change", () => {
+    const part = model.getObjectByName("R_Hand");
+    if (part) part.visible = chkDlonP.checked;
+  });
+
+  // Lewa ręka
+  document.getElementById("chkRekaL").addEventListener("change", () => {
+    const part = model.getObjectByName("L_Hand_Upper");
+    if (part) part.visible = chkRekaL.checked;
+  });
+
+  // Lewa dłoń
+  document.getElementById("chkDlonL").addEventListener("change", () => {
+    const part = model.getObjectByName("L_Hand");
+    if (part) part.visible = chkDlonL.checked;
+  });
+
+  // Noga prawa
+  document.getElementById("chkNogaP").addEventListener("change", () => {
+    const part = model.getObjectByName("R_Leg");
+    if (part) part.visible = chkNogaP.checked;
+  });
+
+  // Noga lewa
+  document.getElementById("chkNogaL").addEventListener("change", () => {
+    const part = model.getObjectByName("L_Leg");
+    if (part) part.visible = chkNogaL.checked;
+  });
+}
+
+
+window.addEventListener("contextmenu", (event) => {
+  // wyłącza menu przeglądarki
+
+  if (!model) return;
+  if (event.target !== renderer.domElement) return;
+
+  mouse.x = (event.clientX / window.innerWidth) * 2 - 1;
+  mouse.y = -(event.clientY / window.innerHeight) * 2 + 1;
+
+  raycaster.setFromCamera(mouse, camera);
+  const intersects = raycaster.intersectObjects(model.children, true);
+
+  if (intersects.length > 0) {
+    const clicked = intersects[0].object;
+
+    // zamiast usuwać ze sceny, chowamy:
+    clicked.visible = false;
+
+    // opcjonalnie: pokazuj komunikat w panelu
+    const boneNameEl = document.getElementById("bone-name");
+    const boneDescEl = document.getElementById("bone-description");
+    boneNameEl.textContent = "Usunięto kość";
+    const clickedName = clicked.name 
+    const prettyName = boneNameMap[clickedName] || clickedName;
+    boneDescEl.textContent = prettyName || "Nieznany obiekt";
+  }
+});
+
+/*      const boneNameEl = document.getElementById("bone-name");
+        const boneDescEl = document.getElementById("bone-description");
+        const clickedName = clicked.name || "Nieznany obiekt";
+        const prettyName = boneNameMap[clickedName] || clickedName;
+        boneNameEl.textContent = prettyName;
+        // Spróbuj znaleźć opis w słowniku
+        const norm = normalizeName(clickedName);
+        boneDescEl.textContent = boneDescriptions[norm] || "Brak opisu dla tej kości.";
+*/
+
+
+ function onModelHover(event) {
+      if(!model) return;
+  const rect = renderer.domElement.getBoundingClientRect();
+  mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+  mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+  raycaster.setFromCamera(mouse, camera);
+  const intersects = raycaster.intersectObjects(model.children, true);
+  if (window.hovered) {
+    window.hovered.material.emissive.setHex(window.hovered.currentHex);
+  }
+
+  if (intersects.length > 0) {
+  const obj = intersects[0].object;
+  if (obj.isMesh) {
+    window.hovered = obj;
+
+    if (!obj.userData.originalMaterial) {
+      obj.userData.originalMaterial = obj.material.clone();
+    }
+    obj.material = obj.material.clone();
+    obj.material.emissive = obj.material.emissive || new THREE.Color(0x000000);
+    obj.material.emissive.setHex(0x555555);
+  }
+}
+}
+
+function dashboard() {
+  window.location.href = "dashboard.html";
+}
+
+    // animacja
+    function animate(){
+      requestAnimationFrame(animate);
+      controls.update();
+      renderer.render(scene, camera);
+      renderer.domElement.addEventListener("mousemove", onModelHover);
+    }
+    animate();
+
+    window.addEventListener("resize", () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+  </script>
+</body>
+</html>

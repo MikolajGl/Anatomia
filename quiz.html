@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz 3D – Kości ręki</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/loaders/GLTFLoader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/controls/OrbitControls.js"></script>
+  <script type="module" src="auth.js"></script>
+  <style>
+    body {
+      margin: 0;
+      background: #1e2a38;
+      color: white;
+      display: flex;
+      padding-bottom: 120px;
+      flex-direction: column;
+      align-items: center;
+    }
+    #model {
+      width: 700px;
+      height: 700px;
+      border: 3px solid #459151;
+      position: absolute;
+      border-radius: 10px;
+      bottom: 110px;
+      left : 20px;
+    }
+   #model_veil {
+  width: 700px;
+  height: 700px;
+  border: 3px solid #459151;
+  position: absolute;
+  bottom: 110px;
+  left: 20px;
+  background-color: #c8c8c8;
+  opacity: 0.4;
+  pointer-events: none;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#final-result {
+  position: absolute;
+  top: 50px;
+  height: 60px;
+  width: 390px;
+  left: 300px;
+  background: #3d5b7e;
+  color: #fff;
+  font-size: 20px;
+  border-radius: 8px;
+  padding: 12px 20px;
+  display: none;
+  z-index: 10;
+}
+#final-score {
+  position: absolute;
+  right: 50px;
+  top: 200px; 
+  display: block; 
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+}
+#final-score div:last-child {
+  margin-bottom: 100px;
+}
+
+#veil_text {
+  position: absolute;
+  top: 40%;
+  left: 25%;
+  font-size: 48px; 
+  font-weight: bold;
+  color: #9e9d9d;
+  transform:  rotate(-45deg)
+}
+
+#result
+{
+  font-size: 24px;
+  font-family: 'Arial', sans-serif;
+  width: 700px; 
+  height: 90px;
+  right: 50px;
+  top: 20px;
+  display: flex;
+  text-align: center; 
+  justify-content: center;
+  align-items: center;
+  text-align: center; 
+  border-radius: 5px;
+  position: absolute;
+  background-color: #3d5b7e;
+}
+
+    #question {
+      margin: 10px;
+      position: absolute;
+      right: 50px;
+      top: 200px;
+    }
+
+    #quiz-select {
+      position: absolute;
+      top: 70px;
+      right: 50px;
+    }
+    #answers{
+      position: absolute;
+      right: 50px;
+      top: 200px;
+      display: none;
+    }
+    #answers1{
+      position: absolute;
+      right: 50px;
+      top: 200px;
+      display: none;
+    }
+    .answer-btn{
+      display: block;
+      width : 700px;
+      margin:auto;
+      border-radius: 5px;
+      background: #3d5b7e;
+      height: 70px;
+      color:White;
+      border: 2px black;
+      transition: background 0.3s, color 0.3s;
+      margin-bottom: 5px;
+    }
+    .answer-btn:hover{
+      background: #4858ee;
+      
+    }
+.end-btn{
+      display: block;
+      width : 250px;
+      margin:auto;
+      border-radius: 5px;
+      background: #3d5b7e;
+      height: 70px;
+      color:White;
+      border: 2px black;
+      transition: background 0.3s, color 0.3s;
+      margin-bottom: 5px;
+    }
+    .end-btn:hover{
+      background: #4858ee;
+    }
+    #progress{
+      display: flex;
+      position: absolute;
+      top: 20px;
+      width: 700px;
+      height: 20px;
+      left:20px;
+      background: #ccc;
+
+    }
+    .progress-odp{
+      flex: 1;
+      border: 2px #ffffff solid;
+      background-color: #676b6b;
+
+    }
+    #quiz-timer{
+      position: absolute;
+      top: 70px;
+      left: 50px;
+      font-size: 18px;
+    }
+    #question-timer{
+      position: absolute;
+      top: 100px;
+      left: 50px;
+      font-size: 18px;
+    }
+
+    #start-overlay{
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #1e2a38;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+  gap: 10px;
+}
+
+
+.bottom-buttons {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(90deg, #1e2a38, #27384c);
+  width: 100%;
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  border-radius: 10px;
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.4);
+}
+
+
+#final-score, #answers, #answers1 {
+  max-height: calc(100vh - 160px); 
+  overflow-y: auto;
+}
+
+#final-score {
+  background: #2b3a4f;
+  border-radius: 12px;
+  color: #fff;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 16px;
+  overflow-y: auto;
+  width: 700px;               
+  min-width: 700px;           
+  right: 50px;
+  top: 120px;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;    
+}
+
+#final-score div {
+  background-color: #3d5b7e;
+  border-radius: 8px;
+  padding: 12px 18px;
+  margin-bottom: 10px;
+  border-left: 6px solid transparent;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  transition: all 0.2s ease;
+  width: 100%;            
+  box-sizing: border-box;
+}
+
+#start-overlay button {
+  background: #2b3a4f;
+  border: 3px solid #459151;     
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 400px;
+  height: 250px;
+  background-size: contain;    
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;              
+  justify-content: center;
+  overflow: hidden;
+}
+#start-overlay button:hover {
+  background-color: #34495e;
+  transform: scale(1.05);
+  border-color: #5db970;
+}
+
+#start-overlay button span {
+  background: rgba(30, 42, 56, 0.9);  
+  width: 100%;
+  padding: 15px;
+  border-radius: 0 0 12px 12px;
+  font-weight: bold;
+}
+
+    .answer1-btn{
+      display: block;
+      width : 700px;
+      margin:auto;
+      height: 70px;
+      border-radius: 5px;
+      background: #3d5b7e;
+      color:White;
+      border: 2px black;
+      transition: background 0.3s, color 0.3s;
+      margin-bottom: 5px;
+    }
+    .answer1-btn:hover{
+      background: #4858ee;
+    }
+  </style>
+</head>
+<body>
+  <div id="final-result"></div>
+  <div id="model"></div>
+  <div id="model_veil"><span id="veil_text">Model niedostępny</span></div>
+  <div id="question"></div>
+  <div id="result"></div> 
+  <div id="answers">
+    <button class="answer-btn" onclick="checkAnswer('A');recordAnswer('A')"></button>
+    <button class="answer-btn" onclick="checkAnswer('B');recordAnswer('B')"></button>
+    <button class="answer-btn" onclick="checkAnswer('C');recordAnswer('C')"></button>
+    <button class="answer-btn" onclick="checkAnswer('D');recordAnswer('D')"></button>
+  </div>
+  <div id="answers1">
+    <button class="answer1-btn" onclick="checkAnswerPF('Prawda');recordAnswer('Prawda')"></button>
+    <button class="answer1-btn" onclick="checkAnswerPF('Fałsz');recordAnswer('Fałsz')"></button>
+  </div>
+  <div id="results-log">
+  <h2 id="final-score"></h2>
+</div>
+
+<!-- Pasek przycisków na dole -->
+<div class="bottom-buttons">
+  <button id="Menu" class="end-btn" onclick="backToMenu()">Powrót do wyboru quizów</button>
+  <button id="Result" class="end-btn" onclick="saveResults()">Zapisz wyniki</button>
+  <button id="Details_b" class="end-btn" onclick="showDetails()">Pokaż odpowiedzi</button>
+  <button id="Dashboard" class="end-btn" onclick="goToDashboard()">Menu Główne</button>
+  <button id="logoutBtn" class="end-btn">Wyloguj się</button>
+</div>
+
+<script type="module">
+  import { logout } from "./auth.js";
+  document.getElementById("logoutBtn").addEventListener("click", logout);
+</script>
+  <div id="output"></div>
+  <div id="timers">
+  <div id="quiz-timer">Czas quizu: 00:00.000</div>
+  <div id="question-timer">Czas pytania: 00:00.000</div>
+  <div id="progress"></div>
+  <div id="start-overlay">
+    
+    <button onclick="startquiz('hand')" style="background-image: url('hand.png')">Quiz: Kości ręki</button>
+<button onclick="startquiz('spine')" style="background-image: url('spine.png')">Quiz: Kręgosłup</button>
+  </div>
+</div>
+  <script>
+    // USTAWIENIA 
+    const MODEL_PATHS = {"hand": "hand.glb", "spine": "spine.glb"};      // model ręki
+/*<div id="quiz-select">
+    <button onclick="loadQuiz('hand')">Quiz: Kości ręki</button>
+    <button onclick="loadQuiz('spine')">Quiz: Kręgosłup</button>
+  </div>*/
+    //  ZMIENNE 
+    let chart = null;
+    let QuizST,QuestionST,QuizINT,QuestionINT;
+    const QUIZ_TIMER_UPDATE_MS = 100;
+    let scene, camera, renderer, controls, raycaster, model;
+    const modelContainer = document.getElementById("model");
+    const questionEl = document.getElementById("question");
+    const resultEl = document.getElementById("result");
+    const mouse = new THREE.Vector2();
+    let currentQuizType = null;
+
+    let results = [];
+
+    let questions = [];
+    let current = 0;
+    let score = 0;
+
+    function startquiz(type){
+      document.getElementById("start-overlay").style.display = "none";
+      loadQuiz(type);
+    }
+    //  INICJALIZACJA 3D 
+    function init3D() {
+      scene = new THREE.Scene();
+      camera = new THREE.PerspectiveCamera(65, modelContainer.clientWidth / modelContainer.clientHeight, 0.1, 1000);
+      renderer = new THREE.WebGLRenderer({ antialias: true });
+      renderer.setSize(modelContainer.clientWidth, modelContainer.clientHeight);
+      scene.background = new THREE.Color(0xadd8e6);
+      modelContainer.appendChild(renderer.domElement);
+      controls = new THREE.OrbitControls(camera, renderer.domElement);
+      controls.maxDistance = 1.1;
+      controls.minDistance = 0.8;
+      controls.enablePan = false;
+      raycaster = new THREE.Raycaster();
+
+      //const ambientLight = new THREE.ambientLight(0x404040);
+      //scene.add(ambientLight);
+
+      const light = new THREE.HemisphereLight(0xffffff, 0x444444, 1);
+      modelContainer.addEventListener("mousemove", onModelHover);
+      scene.add(light);
+      /*const loader = new THREE.GLTFLoader();
+      loader.load(MODEL_PATH, (gltf) => {
+        model= gltf.scene;
+        scene.add(model);
+        const box = new THREE.Box3().setFromObject(model);
+        const center = box.getCenter(new THREE.Vector3());
+        const size = box.getSize(new THREE.Vector3());
+        camera.position.set(0,0,0.8);
+        controls.target.copy(center);
+        controls.update();
+        console.log(" Kośći model:");
+        model.traverse((obj)=> {if (obj.isMesh) console.log(obj.name);});
+        animate();
+      });*/
+
+      window.addEventListener("resize", () => {
+        camera.aspect = modelContainer.clientWidth / modelContainer.clientHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(modelContainer.clientWidth, modelContainer.clientHeight);
+      });
+
+    }
+
+  function formatMs(ms) {
+  const ts = Math.floor(ms / 1000);
+  const m= Math.floor(ts / 60);
+  const s = ts % 60;
+  const mili = Math.floor(ms % 1000);
+  return `${m.toString().padStart(2,'0')}:${s.toString().padStart(2,'0')}.${mili.toString().padStart(3,'0')}`;
+}
+
+function startQuizTimer() {
+  QuizST = Date.now();
+  if (QuizINT) {
+    clearInterval(QuizINT);
+    QuizINT = null;
+  }
+  const e = document.getElementById("quiz-timer");
+  QuizINT = setInterval(() => {
+    const elapsed = Date.now() - QuizST;
+    e.textContent = `Czas quizu: ${formatMs(elapsed)}`;
+  }, QUIZ_TIMER_UPDATE_MS);
+}
+
+function startQuestionTimer() {
+  QuestionST = Date.now();
+  const e = document.getElementById("question-timer");
+  QuestionINT = setInterval(() => {
+    const elapsed = Date.now() - QuestionST;
+    e.textContent = `Czas pytania: ${formatMs(elapsed)}`;
+  }, QUIZ_TIMER_UPDATE_MS);
+}
+
+    //  ANIMACJA 
+    function animate() {
+      requestAnimationFrame(animate);
+      controls.update();
+      renderer.render(scene, camera);
+    }
+
+  
+
+    // OBSŁUGA QUIZU
+    const quiz_paths = {"hand": "quiz_hand.json", "spine": "quiz_spine.json"};
+
+    function loadQuiz(quizType) {
+    results = [];
+    currentQuizType = quizType;
+    current = 0;
+    score = 0;
+    const bar = document.getElementById("progress");
+    bar.innerHTML = "";
+   const loader = new THREE.GLTFLoader();  
+    if (model) {
+      scene.remove(model);
+    }
+      loader.load(MODEL_PATHS[quizType], (gltf) => {
+        model= gltf.scene;
+        scene.add(model);
+        const box = new THREE.Box3().setFromObject(model);
+        const center = box.getCenter(new THREE.Vector3());
+        const size = box.getSize(new THREE.Vector3());
+        camera.position.set(-0.2,0.2,0.8);
+        controls.target.copy(center);
+        controls.update();
+        console.log(" Kośći model:");
+        model.traverse((obj)=> {if (obj.isMesh) console.log(obj.name);});
+        animate();
+      });
+      modelContainer.addEventListener("click", onModelClick);
+      const quizPath= quiz_paths[quizType];
+      fetch(quizPath)
+        .then(res => res.json())
+        .then(data => {
+          questions = data.questions;
+          sq();
+          progressbar();
+          startQuizTimer(); 
+          showQuestion();
+        })
+        .catch(err => questionEl.textContent = "Błąd ładowania quizu!");
+    }
+
+    function checkAnswer(answearKey)
+    {
+      const q = questions[current];
+      if(answearKey === q.correct)
+      {
+        score++;
+        resultEl.textContent = "Poprawnie!";
+      }
+      else
+      {
+        resultEl.textContent = `Zła odpowiedź. Poprawna: ${q.correct}`;
+      }
+      current++;
+      progressbar();
+      setTimeout(showQuestion, 200);
+    }
+
+      function checkAnswerPF(answearKey)
+    {
+      const q = questions[current];
+      if(answearKey === q.correct)
+      {
+        score++;
+        resultEl.textContent = "Poprawnie!";
+      }
+      else
+      {
+        resultEl.textContent = `Zła odpowiedź. Poprawna: ${q.correct}`;
+      }
+  current++;
+  progressbar();
+  setTimeout(showQuestion, 200);
+    }
+
+    function recordAnswer(answearKey) {
+    const q = questions[current - 1];
+    const questionTimeMs = Date.now() - QuestionST;
+    if (!q) return;
+    results.push({
+        question: q.question,
+        userAnswer: answearKey,
+        correctAnswer: q.correct,
+        isCorrect: answearKey === q.correct,
+        timeFormatted: formatMs(questionTimeMs)
+          
+    });
+    progressbar();
+}
+
+    function showQuestion() {
+      if (QuestionINT) {
+    clearInterval(QuestionINT);
+    QuestionINT = null;
+  }
+      if (current >= questions.length) {
+        const resultBox = document.getElementById("final-result");
+  resultBox.innerHTML = `<b>Koniec quizu!</b><br>Wynik: ${score}/${questions.length}`;
+  resultBox.style.display = "block";
+        if (QuizINT) {
+      clearInterval(QuizINT);
+      QuizINT = null;
+    }
+    if (QuestionINT) {
+      clearInterval(QuestionINT);
+      QuestionINT = null;
+    }
+    document.getElementById("answers").style.display = 'none';
+    document.getElementById("answers1").style.display = 'none';
+    charts_3D(results);
+        return;
+      }
+      const question = questions[current];
+      resultEl.textContent = question.question;
+      startQuestionTimer()
+      if (question.type==="abcd")
+      {
+        const answers1Div = document.getElementById("answers1");
+        answers1Div.style.display = 'none';
+        const answersDiv = document.getElementById("answers");
+        answersDiv.style.display = 'block';
+        Object.entries(question.answers).forEach(([key, value], index) => {
+        const btn = answersDiv.children[index]; 
+       btn.textContent = `${key}: ${value}`;   });
+       modelContainer.style.pointerEvents = 'none';
+       document.getElementById('model_veil').style.display = 'flex'; 
+      }
+      else if(question.type==="tf")
+      {
+        const answersDiv = document.getElementById("answers");
+        answersDiv.style.display = 'none';
+        const answers1Div = document.getElementById("answers1");
+        answers1Div.style.display = 'block';
+        modelContainer.style.pointerEvents = 'none';
+        answers1Div.children[0].textContent = question.answers["A"];
+        answers1Div.children[1].textContent = question.answers["B"];
+        document.getElementById('model_veil').style.display = 'flex'; 
+      }
+      else{
+        const answersDiv = document.getElementById("answers");
+        answersDiv.style.display = 'none';
+        const answers1Div = document.getElementById("answers1");
+        answers1Div.style.display = 'none';
+        modelContainer.style.pointerEvents = 'auto';
+        document.getElementById('model_veil').style.display = 'none'; 
+      }
+    }
+
+
+    function onModelClick(event) {
+      if (!model) return;
+      const rect = modelContainer.getBoundingClientRect();
+      mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+      mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+      raycaster.setFromCamera(mouse, camera);
+      const intersects = raycaster.intersectObjects(model.children, true);
+
+      if (intersects.length > 0) {
+        const clicked = intersects[0].object;
+        const q = questions[current];
+        const isCorrect = clicked.name === q.correct_bone;
+
+        if (isCorrect) {
+          score++;
+          highlight(clicked, 0x27ae60); // zielony
+          resultEl.textContent = "Poprawnie!";
+        } else {
+          highlight(clicked, 0xe74c3c); // czerwony
+          resultEl.textContent = `Zła odpowiedź. Poprawna: ${q.correct_bone}`;
+        }
+
+      const questionTimeMs = Date.now() - QuestionST;
+      results.push({
+      question: q.question,
+      userAnswer: clicked.name,
+      correctAnswer: q.correct_bone,
+      isCorrect: isCorrect,
+      timeFormatted: formatMs(questionTimeMs) 
+    });
+progressbar();
+        current++;
+        setTimeout(showQuestion, 200);
+      }
+    }
+
+function onModelHover(event) {
+  const rect = modelContainer.getBoundingClientRect();
+  mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+  mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+  raycaster.setFromCamera(mouse, camera);
+  const intersects = raycaster.intersectObjects(model.children, true);
+  if (window.hovered) {
+    window.hovered.material.emissive.setHex(window.hovered.currentHex);
+  }
+
+  if (intersects.length > 0) {
+  const obj = intersects[0].object;
+  if (obj.isMesh) {
+    window.hovered = obj;
+
+    if (!obj.userData.originalMaterial) {
+      obj.userData.originalMaterial = obj.material.clone();
+    }
+    obj.material = obj.material.clone();
+    obj.material.emissive = obj.material.emissive || new THREE.Color(0x000000);
+    obj.material.emissive.setHex(0x555555);
+  }
+}
+}
+     function charts_3D(results){
+      document.getElementById('model_veil').style.display = 'none'; 
+      if (model) {
+        scene.remove(model);
+        model = null;
+      }
+      const n_correct = results.filter(r => r.isCorrect).length;
+      const n_incorrect = results.length - n_correct;
+
+      const data = [ {
+        value: n_correct,
+        color: "green",
+        label: "Poprawne"
+      },
+      {
+        value: n_incorrect,
+        color: "red",
+        label: "Niepoprawne"
+      }];
+
+
+      const cg = new THREE.Group();
+      cg.name = "chart";
+      const Width = 0.5;
+      const spacing = 0.7;
+      data.forEach((r,i) =>{ const geometry = new THREE.BoxGeometry(Width, r.value * 0.1, Width);
+      const material = new THREE.MeshBasicMaterial({ color: r.color } ); 
+      const bar = new THREE.Mesh(geometry, material);
+      bar.position.x = i * spacing - ((data.length - 1) * spacing)
+      cg.add(bar);}
+    );
+    chart=cg;
+    scene.add(chart);
+    camera.position.set(0, 0, 3);
+    controls.target.set(0, 0, 0);
+    controls.update();
+    }
+
+
+
+    function showDetails(){
+      const finalScoreEl = document.getElementById("final-score");
+      finalScoreEl.innerHTML = "";
+       if (current < questions.length) {
+    alert("Musisz najpierw ukończyć quiz, aby zobaczyć odpowiedzi!");
+    return;
+  }
+      results.forEach((a,b)=>{
+      const q = document.createElement("div");
+      q.innerHTML = `${a.isCorrect ? '<span style="color:green;">Poprawna</span>' : '<span style="color:red;">Niepoprawna</span>'} <br>
+      <b>Pytanie ${b+1}:</b> ${a.question} <br>
+      Twoja odpowiedź: ${a.userAnswer} <br>
+      Poprawna odpowiedź: ${a.correctAnswer} <br> 
+      Czas odpowiedzi: ${a.timeFormatted} <br><br>`;
+      finalScoreEl.appendChild(q); });  
+      //showArray(results);
+    }
+
+    function sq() {
+  for (let i = questions.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [questions[i], questions[j]] = [questions[j], questions[i]];
+  }
+}
+
+  function progressbar(){
+    const bar = document.getElementById("progress");
+    bar.innerHTML = "";
+
+
+    const segmentWidth = 100 / questions.length;
+    for(let i=0;i<questions.length;i++){
+      const segment = document.createElement("div");
+      segment.style.width = `${segmentWidth}%`;
+      segment.className = "progress-odp";
+      if(results[i]){
+        segment.style.backgroundColor = results[i].isCorrect ? "green" : "red";
+      }
+      bar.appendChild(segment);
+    }
+  }
+
+  function backToMenu(){
+  if (model) {
+    scene.remove(model);
+    model = null;
+  }
+  const finalResultBox = document.getElementById("final-result");
+  finalResultBox.style.display = "none";
+  scene.traverse((obj) => {
+  if (obj.name === "chart") {
+    scene.remove(obj);
+    obj.traverse((child) => {
+      if (child.geometry) child.geometry.dispose();
+      if (child.material) {
+        if (Array.isArray(child.material)) {
+          child.material.forEach(m => m.dispose());
+        } else {
+          child.material.dispose();
+        }
+      }
+    });
+  }
+});
+chart = null;
+
+  if (QuizINT) { clearInterval(QuizINT); QuizINT = null; }
+  if (QuestionINT) { clearInterval(QuestionINT); QuestionINT = null; }
+  document.getElementById("final-score").innerHTML = ""; 
+  results = [];
+  current = 0; 
+  score = 0;
+  questions = [];
+  questionEl.textContent = "";
+  resultEl.textContent = "";
+  const bar = document.getElementById("progress");
+  document.getElementById("final-score").innerHTML = "";
+  document.getElementById("question").textContent = "";
+  document.getElementById("result").textContent = "";
+  document.getElementById("answers").style.display = "none";
+  document.getElementById("answers1").style.display = "none";
+  document.getElementById("model_veil").style.display = "flex";
+  document.getElementById("progress").innerHTML = "";
+  document.getElementById("start-overlay").style.display = "flex";
+  camera.position.set(0, 0, 3);
+  controls.target.set(0, 0, 0);
+  controls.update();
+  }
+
+
+  async function saveResults() {
+  const { saveQuizResult } = await import("./auth.js");
+  const totalTimeMs = Date.now() - QuizST;
+  const formattedTotalTime = formatMs(totalTimeMs);
+  if (results.length === 0) {
+    alert("Nie ma wyników!");
+    return;
+  }
+  const quizType = currentQuizType || "nieznany";
+  try {
+    await saveQuizResult(score, questions.length, results, currentQuizType, formattedTotalTime);
+  }
+   catch (err) {
+
+    console.error("Błąd zapisie wyników:", err);
+  }
+}
+
+
+
+  function goToDashboard() {
+  window.location.href = "dashboard.html"; 
+}
+
+    /*function showArray(arr) {
+  const output = document.getElementById("output");
+  output.innerHTML = ""; // czyścimy div
+  arr.forEach((item, index) => {
+    const div = document.createElement("div");
+    div.textContent = `Pytanie ${index + 1}: ${JSON.stringify(item)}`;
+    output.appendChild(div);
+  });
+}*/
+
+    function highlight(bone, color) {
+      if (bone.material) {
+        const oldColor = bone.material.color.clone();
+        bone.material.color.set(color);
+        setTimeout(() => bone.material.color.copy(oldColor), 1500);
+      }
+    }
+
+    // START
+    init3D();
+   // loadQuiz('hand');
+  </script>
+</body>
+</html>

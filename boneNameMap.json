@@ -1,0 +1,227 @@
+  
+  {
+  "boneNameMap": {
+  "Cranium_beige_0": "Czaszka",
+  "Mandible_beige_0": "Żuchwa",
+  "hyoid_beige_0": "Kość gnykowa",
+
+  "c1_beige_0": "Kręg szyjny C1, Kręg szczytowy, kręg szyjny I, dźwigacz (łac. atlas)",
+  "c2_beige_0": "Kręg szyjny C2 (oś, axis)",
+  "c3_beige_0": "Kręg szyjny C3",
+  "c4_beige_0": "Kręg szyjny C4",
+  "c5_beige_0": "Kręg szyjny C5",
+  "c6_beige_0": "Kręg szyjny C6",
+  "c7_beige_0": "Kręg szyjny C7",
+
+  "t1_beige_0": "Kręg piersiowy Th1",
+  "t2_beige_0": "Kręg piersiowy Th2",
+  "t3_beige_0": "Kręg piersiowy Th3",
+  "t4_beige_0": "Kręg piersiowy Th4",
+  "t5_beige_0": "Kręg piersiowy Th5",
+  "t6_beige_0": "Kręg piersiowy Th6",
+  "t7_beige_0": "Kręg piersiowy Th7",
+  "t8_beige_0": "Kręg piersiowy Th8",
+  "t9_beige_0": "Kręg piersiowy Th9",
+  "t10_beige_0": "Kręg piersiowy Th10",
+  "t11_beige_0": "Kręg piersiowy Th11",
+  "t12_beige_0": "Kręg piersiowy Th12",
+
+  "l1_beige_0": "Kręg lędźwiowy L1",
+  "l2_beige_0": "Kręg lędźwiowy L2",
+  "l3_beige_0": "Kręg lędźwiowy L3",
+  "l4_beige_0": "Kręg lędźwiowy L4",
+  "l5_beige_0": "Kręg lędźwiowy L5",
+
+  "Sacrum_beige_0": "Kość krzyżowa",
+  "Coccyx_beige_0": "Kość guziczna",
+  "Sternum_beige_0": "Mostek",
+  "Xiphoid_process_beige_0": "Wyrostek mieczykowaty",
+
+  "l_clavicle_beige_0": "Obojczyk lewy",
+  "r_clavicle_beige_0": "Obojczyk prawy",
+  "l_scapula_beige_0": "Łopatka lewa",
+  "r_scapula_beige_0": "Łopatka prawa",
+
+  "l_humerus_beige_0": "Kość ramienna lewa",
+  "r_humerus_beige_0": "Kość ramienna prawa",
+  "l_radius_beige_0": "Kość promieniowa lewa",
+  "r_radius_beige_0": "Kość promieniowa prawa",
+  "l_ulna_beige_0": "Kość łokciowa lewa",
+  "r_ulna_beige_0": "Kość łokciowa prawa",
+
+  "l_trapezium_beige_0": "Kość czworoboczna większa lewa",
+  "l_trapezoid_beige_0": "Kość czworoboczna mniejsza lewa",
+  "l_capitate_beige_0": "Kość główkowata lewa",
+  "l_hamate_beige_0": "Kość haczykowata lewa",
+  "l_scaphoid_beige_0": "Kość łódeczkowata lewa",
+  "l_lunate_beige_0": "Kość księżycowata lewa",
+  "l_triquetral_beige_0": "Kość trójgraniasta lewa",
+  "l_pisiform_beige_0": "Kość grochowata lewa",
+
+  "l_metacarpal1_beige_0": "Kość śródręcza I lewa",
+  "l_metacarpal2_beige_0": "Kość śródręcza II lewa",
+  "l_metacarpal3_beige_0": "Kość śródręcza III lewa",
+  "l_metacarpal4_beige_0": "Kość śródręcza IV lewa",
+  "l_metacarpal5_beige_0": "Kość śródręcza V lewa",
+
+  "l_proximal_phalange1_beige_0": "Paliczek bliższy I lewej ręki",
+  "l_distal_phalange1_beige_0": "Paliczek dalszy I lewej ręki",
+
+  "l_proximal_phalange2_beige_0": "Paliczek bliższy II lewej ręki",
+  "l_intermediate_phalange2_beige_0": "Paliczek środkowy II lewej ręki",
+  "l_distal_phalange2_beige_0": "Paliczek dalszy II lewej ręki",
+
+  "l_proximal_phalange3_beige_0": "Paliczek bliższy III lewej ręki",
+  "l_intermediate_phalange3_beige_0": "Paliczek środkowy III lewej ręki",
+  "l_distal_phalange3_beige_0": "Paliczek dalszy III lewej ręki",
+
+  "l_proximal_phalange4_beige_0": "Paliczek bliższy IV lewej ręki",
+  "l_intermediate_phalange4_beige_0": "Paliczek środkowy IV lewej ręki",
+  "l_distal_phalange4_beige_0": "Paliczek dalszy IV lewej ręki",
+
+  "l_proximal_phalange5_beige_0": "Paliczek bliższy V lewej ręki",
+  "l_intermediate_phalange5_beige_0": "Paliczek środkowy V lewej ręki",
+  "l_distal_phalange5_beige_0": "Paliczek dalszy V lewej ręki",
+
+
+  "r_trapezium_beige_0": "Kość czworoboczna większa prawa",
+  "r_trapezoid_beige_0": "Kość czworoboczna mniejsza prawa",
+  "r_capitate_beige_0": "Kość główkowata prawa",
+  "r_hamate_beige_0": "Kość haczykowata prawa",
+  "r_scaphoid_beige_0": "Kość łódeczkowata prawa",
+  "r_lunate_beige_0": "Kość księżycowata prawa",
+  "r_triquetral_beige_0": "Kość trójgraniasta prawa",
+  "r_pisiform_beige_0": "Kość grochowata prawa",
+
+  "r_metacarpal1_beige_0": "Kość śródręcza I prawa",
+  "r_metacarpal2_beige_0": "Kość śródręcza II prawa",
+  "r_metacarpal3_beige_0": "Kość śródręcza III prawa",
+  "r_metacarpal4_beige_0": "Kość śródręcza IV prawa",
+  "r_metacarpal5_beige_0": "Kość śródręcza V prawa",
+
+  "r_proximal_phalange1_beige_0": "Paliczek bliższy I prawej ręki",
+  "r_distal_phalange1_beige_0": "Paliczek dalszy I prawej ręki",
+
+  "r_proximal_phalange2_beige_0": "Paliczek bliższy II prawej ręki",
+  "r_intermediate_phalange2_beige_0": "Paliczek środkowy II prawej ręki",
+  "r_distal_phalange2_beige_0": "Paliczek dalszy II prawej ręki",
+
+  "r_proximal_phalange3_beige_0": "Paliczek bliższy III prawej ręki",
+  "r_intermediate_phalange3_beige_0": "Paliczek środkowy III prawej ręki",
+  "r_distal_phalange3_beige_0": "Paliczek dalszy III prawej ręki",
+
+  "r_proximal_phalange4_beige_0": "Paliczek bliższy IV prawej ręki",
+  "r_intermediate_phalange4_beige_0": "Paliczek środkowy IV prawej ręki",
+  "r_distal_phalange4_beige_0": "Paliczek dalszy IV prawej ręki",
+
+  "r_proximal_phalange5_beige_0": "Paliczek bliższy V prawej ręki",
+  "r_intermediate_phalange5_beige_0": "Paliczek środkowy V prawej ręki",
+  "r_distal_phalange5_beige_0": "Paliczek dalszy V prawej ręki",
+
+  "l_femur_beige_0": "Kość udowa lewa",
+  "l_patella_beige_0": "Rzepka lewa",
+  "l_tibia_beige_0": "Kość piszczelowa lewa",
+  "l_fibula_beige_0": "Kość strzałkowa lewa",
+
+  "l_talus_beige_0": "Kość skokowa lewa",
+  "l_calcaneus_beige_0": "Kość piętowa lewa",
+  "l_navicular_beige_0": "Kość łódkowata lewa",
+  "l_cuboid_beige_0": "Kość sześcienna lewa",
+  "l_medial_cuneiform_beige_0": "Kość klinowata przyśrodkowa lewa",
+  "l_intermediate_cuneiform_beige_0": "Kość klinowata pośrednia lewa",
+  "l_lateral_cuneiform_beige_0": "Kość klinowata boczna lewa",
+
+  "l_metatarsal_1_beige_0": "Kość śródstopia I lewa",
+  "l_metatarsal_2_beige_0": "Kość śródstopia II lewa",
+  "l_metatarsal_3_beige_0": "Kość śródstopia III lewa",
+  "l_metatarsal_4_beige_0": "Kość śródstopia IV lewa",
+  "l_metatarsal_5_beige_0": "Kość śródstopia V lewa",
+
+  "l_proximal_phalange_1_beige_0": "Paliczek bliższy I lewej stopy",
+  "l_distal_phalange_1_beige_0": "Paliczek dalszy I lewej stopy",
+
+  "l_proximal_phalange_2_beige_0": "Paliczek bliższy II lewej stopy",
+  "l_intermediate_phalange_2_beige_0": "Paliczek środkowy II lewej stopy",
+  "l_distal_phalange_2_beige_0": "Paliczek dalszy II lewej stopy",
+
+  "l_proximal_phalange_3_beige_0": "Paliczek bliższy III lewej stopy",
+  "l_intermediate_phalange_3_beige_0": "Paliczek środkowy III lewej stopy",
+  "l_distal_phalange_3_beige_0": "Paliczek dalszy III lewej stopy",
+
+  "l_proximal_phalange_4_beige_0": "Paliczek bliższy IV lewej stopy",
+  "l_intermediate_phalange_4_beige_0": "Paliczek środkowy IV lewej stopy",
+  "l_distal_phalange_4_beige_0": "Paliczek dalszy IV lewej stopy",
+
+  "l_proximal_phalange_5_beige_0": "Paliczek bliższy V lewej stopy",
+  "l_interemediate_phalange_5_beige_0": "Paliczek środkowy V lewej stopy",
+  "l_distal_phalange_5_beige_0": "Paliczek dalszy V lewej stopy",
+
+  "r_femur_beige_0": "Kość udowa prawa",
+  "r_patella_beige_0": "Rzepka prawa",
+  "r_tibia_beige_0": "Kość piszczelowa prawa",
+  "r_fibula_beige_0": "Kość strzałkowa prawa",
+
+  "r_talus_beige_0": "Kość skokowa prawa",
+  "r_calcaneus_beige_0": "Kość piętowa prawa",
+  "r_navicular_beige_0": "Kość łódkowata prawa",
+  "r_cuboid_beige_0": "Kość sześcienna prawa",
+  "r_medial_cuneiform_beige_0": "Kość klinowata przyśrodkowa prawa",
+  "r_intermediate_cuneiform_beige_0": "Kość klinowata pośrednia prawa",
+  "r_lateral_cuneiform_beige_0": "Kość klinowata boczna prawa",
+
+  "r_metatarsal_1_beige_0": "Kość śródstopia I prawa",
+  "r_metatarsal_2_beige_0": "Kość śródstopia II prawa",
+  "r_metatarsal_3_beige_0": "Kość śródstopia III prawa",
+  "r_metatarsal_4_beige_0": "Kość śródstopia IV prawa",
+  "r_metatarsal_5_beige_0": "Kość śródstopia V prawa",
+
+  "r_proximal_phalange_1_beige_0": "Paliczek bliższy I prawej stopy",
+  "r_distal_phalange_1_beige_0": "Paliczek dalszy I prawej stopy",
+
+  "r_proximal_phalange_2_beige_0": "Paliczek bliższy II prawej stopy",
+  "r_intermediate_phalange_2_beige_0": "Paliczek środkowy II prawej stopy",
+  "r_distal_phalange_2_beige_0": "Paliczek dalszy II prawej stopy",
+
+  "r_proximal_phalange_3_beige_0": "Paliczek bliższy III prawej stopy",
+  "r_intermediate_phalange_3_beige_0": "Paliczek środkowy III prawej stopy",
+  "r_distal_phalange_3_beige_0": "Paliczek dalszy III prawej stopy",
+
+  "r_proximal_phalange_4_beige_0": "Paliczek bliższy IV prawej stopy",
+  "r_intermediate_phalange_4_beige_0": "Paliczek środkowy IV prawej stopy",
+  "r_distal_phalange_4_beige_0": "Paliczek dalszy IV prawej stopy",
+
+  "r_proximal_phalange_5_beige_0": "Paliczek bliższy V prawej stopy",
+  "r_intermediate_phalange_5_beige_0": "Paliczek środkowy V prawej stopy",
+  "r_distal_phalange_5_beige_0": "Paliczek dalszy V prawej stopy",
+
+
+  "l_oscoxa_beige_0": "Kość miedniczna lewa",
+  "r_oscoxa_beige_0": "Kość miedniczna prawa",
+
+  "sesamoids_beige_0": "Kości trzeszczki lewej stopy",
+  "sesamoids001_beige_0": "Kości trzeszczki prawej stopy",
+  "l_rib1_beige_0": "Żebro I lewe",
+  "l_rib2_beige_0": "Żebro II lewe",
+  "l_rib3_beige_0": "Żebro III lewe",
+  "l_rib4_beige_0": "Żebro IV lewe",
+  "l_rib5_beige_0": "Żebro V lewe",
+  "l_rib6_beige_0": "Żebro VI lewe",
+  "l_rib7_beige_0": "Żebro VII lewe",
+  "l_rib8_beige_0": "Żebro VIII lewe",
+  "l_rib9_beige_0": "Żebro IX lewe",
+  "l_rib10_beige_0": "Żebro X lewe",
+  "l_rib11_beige_0": "Żebro XI lewe",
+  "l_rib12_beige_0": "Żebro XII lewe",
+  "r_rib1_beige_0": "Żebro I prawe",
+  "r_rib2_beige_0": "Żebro II prawe",
+  "r_rib3_beige_0": "Żebro III prawe",
+  "r_rib4_beige_0": "Żebro IV prawe",
+  "r_rib5_beige_0": "Żebro V prawe",
+  "r_rib6_beige_0": "Żebro VI prawe",
+  "r_rib7_beige_0": "Żebro VII prawe",
+  "r_rib8_beige_0": "Żebro VIII prawe",
+  "r_rib9_beige_0": "Żebro IX prawe",
+  "r_rib10_beige_0": "Żebro X prawe",
+  "r_rib11_beige_0": "Żebro XI prawe",
+  "r_rib12_beige_0": "Żebro XII prawe"  }
+  }
